@@ -1,0 +1,295 @@
+{
+  "store": "Kohat General Traders (SAMPLE, fictional)",
+  "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "audit": {
+    "files_read": 6,
+    "rows_in": 1513,
+    "rows_quarantined": 24,
+    "amount_mismatch_corrected": 23,
+    "blank_category_filled": 55,
+    "blank_rows_dropped": 18,
+    "return_rows": 43,
+    "duplicate_rows_dropped": 44,
+    "unit_price_derived": 23,
+    "rows_out": 1427
+  },
+  "net_revenue_pkr": 2197715.0,
+  "gross_revenue_pkr": 2241930.0,
+  "returns_pkr": -44215.0,
+  "return_lines": 43,
+  "avg_sale_line_pkr": 1619.89,
+  "monthly": [
+    {
+      "month": "2026-06",
+      "lines": 205,
+      "return_lines": 6,
+      "units_net": 669,
+      "gross_pkr": 319070.0,
+      "returns_pkr": -8895.0,
+      "net_pkr": 310175.0,
+      "net_mom_pct": null
+    },
+    {
+      "month": "2026-07",
+      "lines": 218,
+      "return_lines": 9,
+      "units_net": 708,
+      "gross_pkr": 330565.0,
+      "returns_pkr": -6890.0,
+      "net_pkr": 323675.0,
+      "net_mom_pct": 4.35
+    },
+    {
+      "month": "2026-08",
+      "lines": 231,
+      "return_lines": 7,
+      "units_net": 729,
+      "gross_pkr": 335675.0,
+      "returns_pkr": -6120.0,
+      "net_pkr": 329555.0,
+      "net_mom_pct": 1.82
+    },
+    {
+      "month": "2026-09",
+      "lines": 244,
+      "return_lines": 9,
+      "units_net": 772,
+      "gross_pkr": 368745.0,
+      "returns_pkr": -10045.0,
+      "net_pkr": 358700.0,
+      "net_mom_pct": 8.84
+    },
+    {
+      "month": "2026-10",
+      "lines": 257,
+      "return_lines": 6,
+      "units_net": 815,
+      "gross_pkr": 380760.0,
+      "returns_pkr": -3010.0,
+      "net_pkr": 377750.0,
+      "net_mom_pct": 5.31
+    },
+    {
+      "month": "2026-11",
+      "lines": 272,
+      "return_lines": 6,
+      "units_net": 949,
+      "gross_pkr": 507115.0,
+      "returns_pkr": -9255.0,
+      "net_pkr": 497860.0,
+      "net_mom_pct": 31.8
+    }
+  ],
+  "category": [
+    {
+      "category": "Grocery",
+      "lines": 354,
+      "return_lines": 10,
+      "units_net": 1178,
+      "gross_pkr": 962185.0,
+      "returns_pkr": -15835.0,
+      "net_pkr": 946350.0,
+      "share_pct": 43.06
+    },
+    {
+      "category": "Beverages",
+      "lines": 208,
+      "return_lines": 6,
+      "units_net": 696,
+      "gross_pkr": 377925.0,
+      "returns_pkr": -11015.0,
+      "net_pkr": 366910.0,
+      "share_pct": 16.7
+    },
+    {
+      "category": "Household",
+      "lines": 232,
+      "return_lines": 6,
+      "units_net": 771,
+      "gross_pkr": 286660.0,
+      "returns_pkr": -5055.0,
+      "net_pkr": 281605.0,
+      "share_pct": 12.81
+    },
+    {
+      "category": "Personal Care",
+      "lines": 203,
+      "return_lines": 7,
+      "units_net": 630,
+      "gross_pkr": 237300.0,
+      "returns_pkr": -3830.0,
+      "net_pkr": 233470.0,
+      "share_pct": 10.62
+    },
+    {
+      "category": "Dairy",
+      "lines": 208,
+      "return_lines": 5,
+      "units_net": 670,
+      "gross_pkr": 197495.0,
+      "returns_pkr": -3915.0,
+      "net_pkr": 193580.0,
+      "share_pct": 8.81
+    },
+    {
+      "category": "Snacks",
+      "lines": 222,
+      "return_lines": 9,
+      "units_net": 697,
+      "gross_pkr": 180365.0,
+      "returns_pkr": -4565.0,
+      "net_pkr": 175800.0,
+      "share_pct": 8.0
+    }
+  ],
+  "channel": [
+    {
+      "channel": "In-store",
+      "lines": 868,
+      "return_lines": 25,
+      "units_net": 2775,
+      "gross_pkr": 1312690.0,
+      "returns_pkr": -20945.0,
+      "net_pkr": 1291745.0,
+      "share_pct": 58.78
+    },
+    {
+      "channel": "WhatsApp",
+      "lines": 362,
+      "return_lines": 13,
+      "units_net": 1192,
+      "gross_pkr": 601215.0,
+      "returns_pkr": -15975.0,
+      "net_pkr": 585240.0,
+      "share_pct": 26.63
+    },
+    {
+      "channel": "Online",
+      "lines": 197,
+      "return_lines": 5,
+      "units_net": 675,
+      "gross_pkr": 328025.0,
+      "returns_pkr": -7295.0,
+      "net_pkr": 320730.0,
+      "share_pct": 14.59
+    }
+  ],
+  "top_products": [
+    {
+      "product": "Rice 5kg",
+      "lines": 70,
+      "return_lines": 2,
+      "units_net": 237,
+      "gross_pkr": 402525.0,
+      "returns_pkr": -6665.0,
+      "net_pkr": 395860.0
+    },
+    {
+      "product": "Atta 10kg",
+      "lines": 62,
+      "return_lines": 1,
+      "units_net": 201,
+      "gross_pkr": 296145.0,
+      "returns_pkr": -2960.0,
+      "net_pkr": 293185.0
+    },
+    {
+      "product": "Tea 950g",
+      "lines": 65,
+      "return_lines": 3,
+      "units_net": 204,
+      "gross_pkr": 253030.0,
+      "returns_pkr": -9495.0,
+      "net_pkr": 243535.0
+    },
+    {
+      "product": "Detergent 1kg",
+      "lines": 62,
+      "return_lines": 1,
+      "units_net": 220,
+      "gross_pkr": 139515.0,
+      "returns_pkr": -1950.0,
+      "net_pkr": 137565.0
+    },
+    {
+      "product": "Cooking Oil 1L",
+      "lines": 65,
+      "return_lines": 3,
+      "units_net": 211,
+      "gross_pkr": 122615.0,
+      "returns_pkr": -3970.0,
+      "net_pkr": 118645.0
+    },
+    {
+      "product": "Butter 200g",
+      "lines": 77,
+      "return_lines": 4,
+      "units_net": 235,
+      "gross_pkr": 112440.0,
+      "returns_pkr": -3740.0,
+      "net_pkr": 108700.0
+    },
+    {
+      "product": "Shampoo 340ml",
+      "lines": 62,
+      "return_lines": 3,
+      "units_net": 191,
+      "gross_pkr": 106090.0,
+      "returns_pkr": -2170.0,
+      "net_pkr": 103920.0
+    },
+    {
+      "product": "Daal Chana 1kg",
+      "lines": 84,
+      "return_lines": 3,
+      "units_net": 272,
+      "gross_pkr": 95015.0,
+      "returns_pkr": -1700.0,
+      "net_pkr": 93315.0
+    },
+    {
+      "product": "Namkeen 400g",
+      "lines": 77,
+      "return_lines": 3,
+      "units_net": 237,
+      "gross_pkr": 93150.0,
+      "returns_pkr": -2330.0,
+      "net_pkr": 90820.0
+    },
+    {
+      "product": "Hand Wash",
+      "lines": 81,
+      "return_lines": 2,
+      "units_net": 278,
+      "gross_pkr": 87745.0,
+      "returns_pkr": -625.0,
+      "net_pkr": 87120.0
+    }
+  ],
+  "quarantine_reasons": [
+    {
+      "reason": "missing order_id",
+      "rows": 6
+    },
+    {
+      "reason": "unknown product, blank category",
+      "rows": 6
+    },
+    {
+      "reason": "unparseable date",
+      "rows": 6
+    },
+    {
+      "reason": "zero qty",
+      "rows": 6
+    }
+  ],
+  "defects_fixed_total": 187
+}

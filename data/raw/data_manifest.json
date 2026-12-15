@@ -1,0 +1,158 @@
+{
+  "store": "Kohat General Traders (SAMPLE, fictional)",
+  "seed": 49,
+  "files": [
+    {
+      "file": "sales_2026-06_SAMPLE.csv",
+      "month": "2026-06",
+      "date_format": "YYYY-MM-DD",
+      "headers": [
+        "Order ID",
+        "Date",
+        "Item",
+        "Category",
+        "Channel",
+        "Qty",
+        "Unit Price (Rs)",
+        "Amount"
+      ],
+      "header_map": {
+        "Order ID": "order_id",
+        "Date": "sale_date",
+        "Item": "product",
+        "Category": "category",
+        "Channel": "channel",
+        "Qty": "qty",
+        "Unit Price (Rs)": "unit_price",
+        "Amount": "amount"
+      }
+    },
+    {
+      "file": "sales_2026-07_SAMPLE.csv",
+      "month": "2026-07",
+      "date_format": "DD/MM/YYYY",
+      "headers": [
+        "amount_pkr",
+        "qty_sold",
+        "product_name",
+        "sale_dt",
+        "channel_name",
+        "cat",
+        "unit_price",
+        "invoice_no"
+      ],
+      "header_map": {
+        "amount_pkr": "amount",
+        "qty_sold": "qty",
+        "product_name": "product",
+        "sale_dt": "sale_date",
+        "channel_name": "channel",
+        "cat": "category",
+        "unit_price": "unit_price",
+        "invoice_no": "order_id"
+      }
+    },
+    {
+      "file": "sales_2026-08_SAMPLE.csv",
+      "month": "2026-08",
+      "date_format": "DD-Mon-YYYY",
+      "headers": [
+        "Bill No",
+        "Bill Date",
+        "Product",
+        "Dept",
+        "Sale Type",
+        "Quantity",
+        "Rate",
+        "Total (Rs)"
+      ],
+      "header_map": {
+        "Bill No": "order_id",
+        "Bill Date": "sale_date",
+        "Product": "product",
+        "Dept": "category",
+        "Sale Type": "channel",
+        "Quantity": "qty",
+        "Rate": "unit_price",
+        "Total (Rs)": "amount"
+      }
+    },
+    {
+      "file": "sales_2026-09_SAMPLE.csv",
+      "month": "2026-09",
+      "date_format": "MM/DD/YYYY",
+      "headers": [
+        "order_id",
+        "txn_date",
+        "sku_name",
+        "category",
+        "channel",
+        "units",
+        "price_pkr",
+        "line_total_pkr",
+        "Notes"
+      ],
+      "header_map": {
+        "order_id": "order_id",
+        "txn_date": "sale_date",
+        "sku_name": "product",
+        "category": "category",
+        "channel": "channel",
+        "units": "qty",
+        "price_pkr": "unit_price",
+        "line_total_pkr": "amount",
+        "Notes": "notes"
+      }
+    },
+    {
+      "file": "sales_2026-10_SAMPLE.csv",
+      "month": "2026-10",
+      "date_format": "DD.MM.YYYY",
+      "headers": [
+        "Invoice",
+        "Dated",
+        "Item Name",
+        "Group",
+        "Medium",
+        "Qty (pcs)",
+        "Price",
+        "Net Amount"
+      ],
+      "header_map": {
+        "Invoice": "order_id",
+        "Dated": "sale_date",
+        "Item Name": "product",
+        "Group": "category",
+        "Medium": "channel",
+        "Qty (pcs)": "qty",
+        "Price": "unit_price",
+        "Net Amount": "amount"
+      }
+    },
+    {
+      "file": "sales_2026-11_SAMPLE.csv",
+      "month": "2026-11",
+      "date_format": "DD Mon YYYY",
+      "headers": [
+        "ID",
+        "Sale Date",
+        "Product Name",
+        "Category",
+        "Channel",
+        "Quantity Sold",
+        "Unit Price PKR",
+        "Amount PKR"
+      ],
+      "header_map": {
+        "ID": "order_id",
+        "Sale Date": "sale_date",
+        "Product Name": "product",
+        "Category": "category",
+        "Channel": "channel",
+        "Quantity Sold": "qty",
+        "Unit Price PKR": "unit_price",
+        "Amount PKR": "amount"
+      }
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+order_id,txn_date,sku_name,category,channel,units,price_pkr,line_total_pkr,Notes
+KGT-202609-0023,09/13/2026,Soap 3-pack,Household,In-store,3,PKR 290.00,PKR 870.00,credit
+KGT-202609-0056,09/11/2026,Detergent 1kg,Household,WhatsApp,-3,PKR 650.00,"-PKR 1,950.00",regular
+KGT-202609-0138,09/27/2026,Hand Wash,Personal Care,In-store,4,PKR 315.00,"PKR 1,260.00",
+KGT-202609-0228,09/13/2026,Milk 1L,Dairy,In-store,1,PKR 210.00,PKR 210.00,credit
+KGT-202609-0007,09/02/2026,Biscuits Family Pack,Snacks,Online,5,PKR 215.00,"PKR 1,075.00",
+KGT-202609-0210,09/13/2026,Namkeen 400g,Snacks,In-store,6,PKR 400.00,"PKR 2,400.00",credit
+KGT-202609-0197,09/24/2026,Cooking Oil 1L,Grocery,In-store,3,PKR 580.00,"PKR 1,740.00",paid cash
+KGT-202609-0147,09/06/2026,Hand Wash,Personal Care,Online,2,PKR 305.00,PKR 610.00,
+KGT-202609-0156,09/01/2026,Sugar 1kg,Grocery,WhatsApp,1,PKR 180.00,PKR 180.00,regular
+KGT-202609-0016,09/02/2026,Chips Large,Snacks,WhatsApp,2,PKR 155.00,PKR 310.00,paid cash
+KGT-202609-0139,09/21/2026,Namkeen 400g,Snacks,WhatsApp,1,PKR 385.00,PKR 385.00,credit
+KGT-202609-0220,09/07/2026,Atta 10kg,Grocery,WhatsApp,5,"PKR 1,420.00","PKR 7,100.00",
+KGT-202609-0216,09/27/2026,Toothpaste,Personal Care,In-store,3,PKR 265.00,PKR 795.00,regular
+KGT-202609-0078,09/22/2026,Chips Large,Snacks,WhatsApp,5,PKR 145.00,PKR 725.00,
+KGT-202609-0019,09/17/2026,Soft Drink 1.5L,Beverages,WhatsApp,3,PKR 190.00,PKR 570.00,
+KGT-202609-0053,09/01/2026,Hand Wash,Personal Care,WhatsApp,4,PKR 320.00,"PKR 1,280.00",regular
+KGT-202609-0047,09/23/2026,Shampoo 340ml,Personal Care,WhatsApp,3,PKR 560.00,"PKR 1,680.00",
+KGT-202609-0152,09/02/2026,Chips Large,Snacks,In-store,4,PKR 145.00,PKR 580.00,paid cash
+KGT-202609-0022,09/21/2026,Atta 10kg,Grocery,WhatsApp,4,"PKR 1,515.00","PKR 6,060.00",paid cash
+KGT-202609-0002,09/04/2026,Toothpaste,Personal Care,In-store,1,PKR 255.00,PKR 255.00,regular
+KGT-202609-0105,09/14/2026,Milk 1L,Dairy,WhatsApp,2,PKR 215.00,PKR 430.00,paid cash
+KGT-202609-0061,09/04/2026,Soft Drink 1.5L,Beverages,Online,4,PKR 195.00,PKR 780.00,paid cash
+KGT-202609-0083,09/03/2026,Biscuits Family Pack,Snacks,Online,2,PKR 220.00,PKR 440.00,regular
+KGT-202609-0052,09/06/2026,Namkeen 400g,Snacks,Online,4,PKR 375.00,"PKR 1,500.00",regular
+KGT-202609-0207,09/26/2026,Soft Drink 1.5L,Beverages,In-store,5,PKR 195.00,PKR 975.00,paid cash
+KGT-202609-0116,09/09/2026,Shampoo 340ml, personal care ,Online,4,PKR 530.00,"PKR 2,120.00",regular
+KGT-202609-0104,09/22/2026,Namkeen 400g,Snacks,WhatsApp,3,PKR 385.00,"PKR 1,155.00",paid cash
+KGT-202609-0077,09/19/2026,Daal Chana 1kg, grocery ,In-store,1,PKR 355.00,PKR 355.00,credit
+KGT-202609-0184,09/17/2026,Milk 1L,Dairy,In-store,1,PKR 205.00,PKR 205.00,credit
+KGT-202609-9002,09/04/2026,Toothpaste,Personal Care,In-store,0,PKR 255.00,PKR 0.00,regular
+KGT-202609-0082,09/21/2026,Sugar 1kg,Grocery,In-store,4,PKR 170.00,PKR 680.00,regular
+KGT-202609-0203,09/21/2026,Sugar 1kg,Grocery,In-store,5,PKR 185.00,PKR 925.00,credit
+KGT-202609-0128,09/18/2026,Chips Large,Snacks,In-store,5,PKR 150.00,PKR 750.00,credit
+KGT-202609-0025,09/24/2026,Sugar 1kg,Grocery,WhatsApp,2,PKR 175.00,PKR 350.00,
+KGT-202609-0071,09/21/2026,Detergent 1kg,Household,WhatsApp,5,PKR 625.00,"PKR 3,125.00",regular
+KGT-202609-0155,09/25/2026,Tea 950g,Beverages,In-store,3,"PKR 1,220.00","PKR 3,660.00",regular
+KGT-202609-0054,09/28/2026,Soap 3-pack,Household,Online,5,PKR 285.00,"PKR 1,425.00",credit
+KGT-202609-0100,09/23/2026,Namkeen 400g,Snacks,WhatsApp,2,PKR 380.00,PKR 760.00,regular
+KGT-202609-0204,09/23/2026,Soap 3-pack,Household,In-store,4,PKR 290.00,"PKR 1,160.00",credit
+KGT-202609-0218,09/02/2026,Soap 3-pack,HOUSEHOLD,WhatsApp,4,PKR 290.00,"PKR 1,160.00",regular
+KGT-202609-0188,09/15/2026,Cooking Oil 1L,Grocery,In-store,2,PKR 560.00,"PKR 1,120.00",paid cash
+KGT-202609-0113,09/24/2026,Tea 950g,Beverages,WhatsApp,3,"PKR 1,200.00","PKR 3,600.00",regular
+KGT-202609-0107,09/24/2026,Rice 5kg,Grocery,In-store,1,"PKR 1,730.00","PKR 1,730.00",
+KGT-202609-0187,09/17/2026,Chips Large,Snacks,WhatsApp,4,PKR 155.00,PKR 620.00,credit
+KGT-202609-0199,09/28/2026,Sugar 1kg,GROCERY,In-store,1,PKR 185.00,PKR 185.00,
+KGT-202609-0222,09/07/2026,Atta 10kg,Grocery,WhatsApp,2,"PKR 1,475.00","PKR 2,950.00",paid cash
+KGT-202609-0024,09/13/2026,Toothpaste,Personal Care,In-store,3,PKR 265.00,PKR 795.00,regular
+KGT-202609-0191,09/21/2026,Juice 1L,Beverages,In-store,5,PKR 315.00,"PKR 1,575.00",paid cash
+KGT-202609-0125,09/19/2026,Daal Chana 1kg, grocery ,In-store,3,PKR 330.00,PKR 990.00,credit
+KGT-202609-0059,09/23/2026,Hand Wash,Personal Care,In-store,3,PKR 310.00,PKR 930.00,
+KGT-202609-0069,09/21/2026,Detergent 1kg,Household,WhatsApp,1,PKR 615.00,PKR 615.00,
+KGT-202609-0235,09/02/2026,Sugar 1kg,Grocery,WhatsApp,2,PKR 175.00,PKR 350.00,paid cash
+KGT-202609-0036,09/20/2026,Dishwash Liquid,Household,In-store,1,PKR 240.00,PKR 240.00,regular
+KGT-202609-0089,09/16/2026,Namkeen 400g,Snacks,Online,5,PKR 380.00,"PKR 1,900.00",paid cash
+KGT-202609-0154,09/22/2026,Atta 10kg,Grocery,WhatsApp,2,"PKR 1,490.00","PKR 2,980.00",
+KGT-202609-0223,09/14/2026,Juice 1L,Beverages,In-store,5,PKR 315.00,"PKR 1,575.00",regular
+KGT-202609-0142,09/22/2026,Butter 200g,Dairy,In-store,4,PKR 480.00,"PKR 1,920.00",paid cash
+KGT-202609-0060,09/12/2026,Sugar 1kg,Grocery,In-store,5,PKR 175.00,PKR 875.00,credit
+KGT-202609-0215,09/21/2026,Juice 1L,Beverages,Online,3,PKR 310.00,PKR 930.00,regular
+KGT-202609-0028,09/19/2026,Sugar 1kg,Grocery,In-store,5,,PKR 850.00,
+KGT-202609-0065,09/05/2026,Namkeen 400g,SNACKS,WhatsApp,4,PKR 385.00,"PKR 1,540.00",paid cash
+KGT-202609-0020,09/20/2026,Chips Large,Snacks,Online,6,PKR 150.00,PKR 900.00,credit
+KGT-202609-0080,09/10/2026,Dishwash Liquid,Household,WhatsApp,2,PKR 250.00,PKR 500.00,
+,,,,,,,,
+KGT-202609-0106,09/13/2026,Yogurt 500g,Dairy,In-store,6,PKR 190.00,"PKR 1,140.00",paid cash
+KGT-202609-0170,09/22/2026,Yogurt 500g,Dairy,WhatsApp,2,PKR 180.00,PKR 360.00,
+KGT-202609-0021,09/20/2026,Tea 950g,Beverages,In-store,3,"PKR 1,180.00","PKR 3,540.00",
+KGT-202609-0212,09/14/2026,Sugar 1kg,Grocery,WhatsApp,5,PKR 175.00,PKR 875.00,
+KGT-202609-0159,09/25/2026,Rice 5kg,Grocery,Online,3,"PKR 1,705.00","PKR 5,115.00",credit
+KGT-202609-0109,09/07/2026,Biscuits Family Pack,Snacks,In-store,5,PKR 215.00,"PKR 1,075.00",
+KGT-202609-0040,09/20/2026,Soft Drink 1.5L,Beverages,Online,4,PKR 190.00,PKR 760.00,paid cash
+KGT-202609-0158,09/21/2026,Dishwash Liquid,Household,In-store,6,PKR 235.00,"PKR 1,410.00",paid cash
+KGT-202609-0012,09/26/2026,Soft Drink 1.5L,Beverages,In-store,5,PKR 190.00,PKR 950.00,
+KGT-202609-0131,09/13/2026,Soap 3-pack,Household,WhatsApp,1,PKR 275.00,PKR 275.00,
+KGT-202609-0004,09/01/2026,Yogurt 500g,Dairy,In-store,3,PKR 185.00,PKR 555.00,credit
+KGT-202609-0208,09/07/2026,Yogurt 500g,Dairy,In-store,2,PKR 185.00,PKR 370.00,credit
+KGT-202609-0148,09/28/2026,Sugar 1kg,Grocery,WhatsApp,6,,"PKR 1,020.00",
+KGT-202609-0064,09/03/2026,Butter 200g,Dairy,Online,5,PKR 470.00,"PKR 2,350.00",regular
+KGT-202609-0182,09/12/2026,Hand Wash,Personal Care,WhatsApp,2,PKR 310.00,PKR 620.00,
+KGT-202609-0032,09/10/2026,Yogurt 500g,Dairy,In-store,4,PKR 180.00,PKR 720.00,paid cash
+KGT-202609-0033,09/14/2026,Rice 5kg,Grocery,In-store,6,"PKR 1,615.00","PKR 9,690.00",
+KGT-202609-0144,09/13/2026,Butter 200g,Dairy,In-store,2,PKR 475.00,PKR 950.00,
+KGT-202609-0037,09/12/2026,Tea 950g,Beverages,WhatsApp,2,"PKR 1,230.00","PKR 2,460.00",
+KGT-202609-9001,32/13/2026,Atta 10kg, grocery ,WhatsApp,4,"PKR 1,490.00","PKR 5,960.00",
+KGT-202609-0073,09/09/2026,Shampoo 340ml,Personal Care,WhatsApp,6,PKR 545.00,"PKR 3,270.00",
+KGT-202609-0189,09/28/2026,Detergent 1kg,Household,In-store,2,PKR 630.00,"PKR 1,260.00",paid cash
+KGT-202609-0103,09/05/2026,Daal Chana 1kg,Grocery,Online,-1,PKR 330.00,-PKR 330.00,paid cash
+KGT-202609-0027,09/07/2026,Sugar 1kg,Grocery,In-store,3,PKR 180.00,PKR 540.00,credit
+KGT-202609-0110,09/03/2026,Namkeen 400g,Snacks,In-store,4,PKR 370.00,"PKR 1,480.00",regular
+KGT-202609-0050,09/10/2026,Milk 1L,Dairy,In-store,4,PKR 210.00,PKR 840.00,credit
+KGT-202609-0096,09/18/2026,Atta 10kg,Grocery,Online,6,"PKR 1,445.00","PKR 8,670.00",
+KGT-202609-0111,09/04/2026,Namkeen 400g,Snacks,In-store,3,PKR 385.00,"PKR 1,155.00",regular
+KGT-202609-0101,09/15/2026,Shampoo 340ml, personal care ,In-store,5,PKR 545.00,"PKR 2,675.00",credit
+KGT-202609-0079,09/15/2026,Shampoo 340ml,Personal Care,In-store,4,PKR 550.00,"PKR 2,200.00",
+KGT-202609-0046,09/24/2026,Soft Drink 1.5L,Beverages,In-store,3,PKR 190.00,PKR 570.00,
+KGT-202609-0081,09/11/2026,Milk 1L,Dairy,In-store,6,PKR 205.00,"PKR 1,230.00",paid cash
+KGT-202609-0049,09/27/2026,Chips Large,Snacks,In-store,4,PKR 150.00,PKR 600.00,
+KGT-202609-0092,09/19/2026,Detergent 1kg,Household,Online,4,PKR 630.00,"PKR 2,520.00",regular
+KGT-202609-0239,09/24/2026,Namkeen 400g,,In-store,6,PKR 390.00,"PKR 2,340.00",paid cash
+KGT-202609-0177,09/25/2026,Tea 950g,Beverages,WhatsApp,4,"PKR 1,205.00","PKR 4,820.00",
+KGT-202609-0129,09/04/2026,Detergent 1kg,Household,WhatsApp,1,PKR 610.00,PKR 610.00,regular
+KGT-202609-0137,09/25/2026,Toothpaste,Personal Care,In-store,1,PKR 255.00,PKR 255.00,
+KGT-202609-0127,09/18/2026,Detergent 1kg,Household,In-store,5,PKR 605.00,"PKR 3,025.00",paid cash
+KGT-202609-0194,09/26/2026,Daal Chana 1kg,Grocery,In-store,4,PKR 355.00,"PKR 1,420.00",
+KGT-202609-0195,09/23/2026,Rice 5kg,Grocery,In-store,4,"PKR 1,620.00","PKR 6,480.00",
+KGT-202609-0140,09/10/2026,Biscuits Family Pack, snacks ,WhatsApp,1,PKR 230.00,PKR 230.00,credit
+KGT-202609-0018,09/26/2026,Sugar 1kg,GROCERY,In-store,2,PKR 175.00,PKR 350.00,credit
+KGT-202609-0087,09/21/2026,Shampoo 340ml,Personal Care,In-store,3,PKR 530.00,"PKR 1,590.00",credit
+KGT-202609-0173,09/24/2026,Soft Drink 1.5L,Beverages,In-store,2,PKR 185.00,PKR 370.00,
+KGT-202609-0179,09/20/2026,Detergent 1kg,Household,In-store,2,PKR 640.00,"PKR 1,280.00",paid cash
+KGT-202609-0086,09/02/2026,Dishwash Liquid,Household,WhatsApp,2,PKR 245.00,PKR 490.00,
+KGT-202609-0058,09/25/2026,Hand Wash,Personal Care,In-store,1,PKR 305.00,PKR 305.00,
+KGT-202609-0213,09/11/2026,Rice 5kg,Grocery,In-store,6,"PKR 1,720.00","PKR 10,320.00",
+KGT-202609-0013,09/22/2026,Detergent 1kg,Household,WhatsApp,2,PKR 625.00,"PKR 1,250.00",paid cash
+KGT-202609-0118,09/08/2026,Soft Drink 1.5L,Beverages,WhatsApp,4,PKR 190.00,PKR 760.00,regular
+KGT-202609-0039,09/22/2026,Cooking Oil 1L,Grocery,In-store,5,PKR 545.00,"PKR 2,725.00",credit
+KGT-202609-0225,09/26/2026,Soft Drink 1.5L,Beverages,In-store,3,PKR 185.00,PKR 555.00,regular
+KGT-202609-0030,09/09/2026,Tea 950g,Beverages,In-store,2,"PKR 1,205.00","PKR 2,410.00",
+KGT-202609-0042,09/18/2026,Namkeen 400g,Snacks,WhatsApp,1,PKR 380.00,PKR 380.00,credit
+KGT-202609-0010,09/05/2026,Soap 3-pack,Household,In-store,2,PKR 270.00,PKR 540.00,
+KGT-202609-0124,09/04/2026,Shampoo 340ml,Personal Care,In-store,4,PKR 525.00,"PKR 2,100.00",paid cash
+KGT-202609-0043,09/09/2026,Toothpaste, personal care ,In-store,3,PKR 265.00,PKR 795.00,credit
+KGT-202609-0193,09/28/2026,Chips Large,Snacks,In-store,2,PKR 155.00,PKR 310.00,regular
+KGT-202609-0093,09/23/2026,Soap 3-pack,Household,Online,5,PKR 285.00,"PKR 1,425.00",paid cash
+KGT-202609-0240,09/02/2026,Soap 3-pack,Household,In-store,5,PKR 280.00,"PKR 1,400.00",paid cash
+KGT-202609-0141,09/24/2026,Chips Large,Snacks,Online,3,PKR 155.00,PKR 465.00,
+KGT-202609-0076,09/05/2026,Tea 950g,Beverages,WhatsApp,1,"PKR 1,180.00","PKR 1,180.00",credit
+KGT-202609-0136,09/10/2026,Rice 5kg,Grocery,In-store,3,"PKR 1,655.00","PKR 4,965.00",credit
+,,,,,,,,
+KGT-202609-0011,09/21/2026,Toothpaste,Personal Care,In-store,-1,PKR 270.00,-PKR 270.00,
+KGT-202609-0132,09/03/2026,Rice 5kg,Grocery,In-store,4,"PKR 1,650.00","PKR 6,600.00",paid cash
+KGT-202609-0198,09/08/2026,Chips Large,Snacks,WhatsApp,6,PKR 150.00,PKR 900.00,paid cash
+KGT-202609-0053,09/01/2026,Hand Wash,Personal Care,WhatsApp,4,PKR 320.00,"PKR 1,280.00",regular
+KGT-202609-0122,09/22/2026,Dishwash Liquid,Household,Online,6,PKR 240.00,"PKR 1,440.00",paid cash
+KGT-202609-0055,09/16/2026,Dishwash Liquid,Household,In-store,1,PKR 250.00,PKR 250.00,paid cash
+KGT-202609-0160,09/28/2026,Butter 200g,Dairy,WhatsApp,2,PKR 465.00,PKR 930.00,
+KGT-202609-0183,09/05/2026,Detergent 1kg,Household,Online,6,PKR 615.00,"PKR 3,690.00",
+KGT-202609-0119,09/12/2026,Rice 5kg,Grocery,WhatsApp,5,"PKR 1,680.00","PKR 8,400.00",credit
+KGT-202609-0143,09/25/2026,Daal Chana 1kg, grocery ,In-store,6,PKR 330.00,"PKR 1,980.00",
+KGT-202609-0033,09/14/2026,Rice 5kg,Grocery,In-store,6,"PKR 1,615.00","PKR 9,690.00",
+KGT-202609-0162,09/06/2026,Butter 200g,Dairy,In-store,2,PKR 485.00,PKR 970.00,
+KGT-202609-0202,09/22/2026,Dishwash Liquid, household ,WhatsApp,5,PKR 250.00,"PKR 1,250.00",
+,09/03/2026,Soap 3-pack,Household,Online,2,PKR 295.00,PKR 590.00,
+KGT-202609-0169,09/02/2026,Chips Large,Snacks,WhatsApp,1,PKR 150.00,PKR 150.00,paid cash
+KGT-202609-0048,09/24/2026,Tea 950g, beverages ,In-store,2,"PKR 1,170.00","PKR 2,340.00",regular
+KGT-202609-0164,09/17/2026,Detergent 1kg,Household,In-store,6,PKR 640.00,"PKR 3,840.00",credit
+KGT-202609-0145,09/20/2026,Daal Chana 1kg,,WhatsApp,-1,PKR 335.00,-PKR 335.00,
+KGT-202609-0074,09/20/2026,Yogurt 500g,Dairy,In-store,5,PKR 180.00,PKR 900.00,
+KGT-202609-0068,09/02/2026,Butter 200g,Dairy,In-store,1,PKR 460.00,PKR 460.00,
+KGT-202609-0171,09/23/2026,Atta 10kg,Grocery,WhatsApp,4,"PKR 1,415.00","PKR 5,660.00",paid cash
+KGT-202609-0186,09/09/2026,Tea 950g,Beverages,Online,1,"PKR 1,215.00","PKR 1,215.00",paid cash
+KGT-202609-0161,09/19/2026,Hand Wash,Personal Care,WhatsApp,2,PKR 310.00,PKR 620.00,regular
+KGT-202609-0178,09/16/2026,Toothpaste,Personal Care,In-store,3,PKR 265.00,PKR 795.00,
+KGT-202609-0084,09/09/2026,Juice 1L,Beverages,WhatsApp,2,PKR 320.00,PKR 640.00,credit
+KGT-202609-0017,09/06/2026,Chips Large,Snacks,WhatsApp,1,PKR 155.00,PKR 155.00,credit
+KGT-202609-0015,09/20/2026,Butter 200g,Dairy,In-store,6,PKR 450.00,"PKR 2,700.00",regular
+KGT-202609-0026,09/21/2026,Biscuits Family Pack,Snacks,In-store,4,PKR 220.00,PKR 880.00,regular
+KGT-202609-0150,09/16/2026,Soft Drink 1.5L,Beverages,In-store,1,PKR 195.00,PKR 195.00,credit
+KGT-202609-0209,09/07/2026,Biscuits Family Pack,Snacks,In-store,2,PKR 220.00,PKR 440.00,credit
+KGT-202609-0038,09/27/2026,Yogurt 500g,Dairy,Online,1,PKR 180.00,PKR 180.00,
+KGT-202609-0201,09/15/2026,Tea 950g, beverages ,WhatsApp,2,"PKR 1,155.00","PKR 2,310.00",credit
+KGT-202609-0045,09/13/2026,Butter 200g,Dairy,WhatsApp,5,PKR 450.00,"PKR 2,250.00",credit
+KGT-202609-0051,09/10/2026,Toothpaste,Personal Care,Online,3,PKR 255.00,PKR 765.00,
+KGT-202609-0157,09/23/2026,Soft Drink 1.5L,Beverages,Online,4,PKR 200.00,PKR 800.00,credit
+KGT-202609-0088,09/10/2026,Dishwash Liquid,Household,Online,3,PKR 245.00,PKR 735.00,credit
+KGT-202609-0196,09/18/2026,Daal Chana 1kg,Grocery,Online,3,PKR 340.00,"PKR 1,020.00",credit
+KGT-202609-0070,09/07/2026,Juice 1L,Beverages,Online,5,PKR 330.00,"PKR 1,650.00",
+KGT-202609-0230,09/18/2026,Milk 1L,Dairy,In-store,6,PKR 215.00,"PKR 1,290.00",
+KGT-202609-0205,09/20/2026,Namkeen 400g,Snacks,In-store,4,PKR 380.00,"PKR 1,520.00",regular
+KGT-202609-0075,09/16/2026,Cooking Oil 1L,Grocery,Online,3,PKR 585.00,"PKR 1,755.00",
+KGT-202609-0149,09/28/2026,Dishwash Liquid,Household,In-store,4,PKR 240.00,PKR 960.00,paid cash
+KGT-202609-0153,09/14/2026,Daal Chana 1kg,Grocery,In-store,2,PKR 340.00,PKR 680.00,regular
+KGT-202609-0241,09/20/2026,Milk 1L,Dairy,In-store,6,PKR 210.00,"PKR 1,260.00",
+KGT-202609-0180,09/24/2026,Sugar 1kg,Grocery,In-store,2,PKR 175.00,PKR 350.00,regular
+KGT-202609-0244,09/13/2026,Dishwash Liquid,Household,In-store,1,PKR 235.00,PKR 235.00,credit
+KGT-202609-0226,09/05/2026,Yogurt 500g,Dairy,WhatsApp,4,PKR 175.00,PKR 700.00,
+KGT-202609-0094,09/12/2026,Dishwash Liquid,Household,In-store,6,PKR 245.00,"PKR 1,470.00",paid cash
+KGT-202609-0017,09/06/2026,Chips Large,Snacks,WhatsApp,1,PKR 155.00,PKR 155.00,credit
+KGT-202609-0185,09/21/2026,Atta 10kg,Grocery,WhatsApp,1,"PKR 1,415.00","PKR 1,415.00",credit
+KGT-202609-0163,09/03/2026,Butter 200g,Dairy,In-store,1,PKR 460.00,PKR 460.00,regular
+KGT-202609-0099,09/27/2026,Rice 5kg,,Online,5,"PKR 1,695.00","PKR 8,475.00",credit
+KGT-202609-0134,09/05/2026,Toothpaste,Personal Care,In-store,2,PKR 265.00,PKR 530.00,
+KGT-202609-0091,09/22/2026,Dishwash Liquid,Household,In-store,5,PKR 240.00,"PKR 1,200.00",
+KGT-202609-0126,09/12/2026,Juice 1L,Beverages,WhatsApp,2,PKR 315.00,PKR 630.00,regular
+KGT-202609-0005,09/15/2026,Yogurt 500g,Dairy,WhatsApp,1,PKR 185.00,PKR 185.00,credit
+KGT-202609-0041,09/17/2026,Cooking Oil 1L,GROCERY,In-store,2,PKR 555.00,"PKR 1,110.00",paid cash
+KGT-202609-0120,09/21/2026,Dishwash Liquid,Household,In-store,6,PKR 240.00,"PKR 1,440.00",regular
+KGT-202609-9004,09/01/2026,Mystery Item X,,In-store,3,PKR 185.00,PKR 555.00,credit
+KGT-202609-0114,09/10/2026,Juice 1L, beverages ,In-store,1,PKR 310.00,PKR 310.00,
+KGT-202609-0097,09/15/2026,Cooking Oil 1L,Grocery,Online,-3,PKR 580.00,"-PKR 1,740.00",
+KGT-202609-0175,09/28/2026,Sugar 1kg,Grocery,In-store,1,PKR 175.00,PKR 175.00,credit
+KGT-202609-0227,09/12/2026,Biscuits Family Pack,Snacks,WhatsApp,3,PKR 220.00,PKR 660.00,paid cash
+,,,,,,,,
+KGT-202609-0117,09/12/2026,Toothpaste,Personal Care,In-store,2,PKR 260.00,PKR 520.00,
+KGT-202609-0035,09/16/2026,Juice 1L,Beverages,In-store,4,PKR 335.00,"PKR 1,340.00",regular
+KGT-202609-0057,09/16/2026,Chips Large,Snacks,WhatsApp,1,PKR 145.00,PKR 145.00,
+KGT-202609-0242,09/17/2026,Butter 200g,Dairy,In-store,3,PKR 470.00,"PKR 1,410.00",
+KGT-202609-0135,09/03/2026,Cooking Oil 1L,Grocery,In-store,-2,PKR 550.00,"-PKR 1,100.00",regular
+KGT-202609-0067,09/07/2026,Biscuits Family Pack,Snacks,In-store,5,PKR 225.00,"PKR 1,125.00",
+KGT-202609-0206,09/23/2026,Namkeen 400g,Snacks,In-store,4,PKR 375.00,"PKR 1,500.00",paid cash
+KGT-202609-0174,09/19/2026,Biscuits Family Pack,Snacks,In-store,5,PKR 225.00,"PKR 1,125.00",
+KGT-202609-0029,09/24/2026,Tea 950g,Beverages,In-store,4,"PKR 1,230.00","PKR 4,920.00",credit
+KGT-202609-0232,09/02/2026,Toothpaste,Personal Care,In-store,2,PKR 260.00,PKR 520.00,credit
+KGT-202609-0165,09/02/2026,Toothpaste,Personal Care,In-store,2,PKR 270.00,PKR 540.00,paid cash
+KGT-202609-0243,09/24/2026,Soap 3-pack,Household,In-store,1,PKR 275.00,PKR 275.00,regular
+KGT-202609-0229,09/21/2026,Daal Chana 1kg,Grocery,In-store,4,PKR 355.00,"PKR 1,420.00",
+KGT-202609-0217,09/20/2026,Tea 950g,Beverages,In-store,-3,"PKR 1,205.00","-PKR 3,615.00",credit
+KGT-202609-0151,09/01/2026,Toothpaste,Personal Care,In-store,1,PKR 255.00,PKR 255.00,
+KGT-202609-0221,09/11/2026,Dishwash Liquid,Household,In-store,2,PKR 245.00,PKR 490.00,credit
+KGT-202609-0014,09/27/2026,Chips Large,Snacks,WhatsApp,3,PKR 150.00,PKR 450.00,
+KGT-202609-0200,09/12/2026,Atta 10kg,Grocery,WhatsApp,3,"PKR 1,505.00","PKR 4,515.00",credit
+KGT-202609-0044,09/02/2026,Daal Chana 1kg,Grocery,Online,1,PKR 345.00,PKR 345.00,regular
+KGT-202609-0199,09/28/2026,Sugar 1kg,GROCERY,In-store,1,PKR 185.00,PKR 185.00,
+KGT-202609-0006,09/19/2026,Cooking Oil 1L,Grocery,In-store,5,PKR 550.00,"PKR 2,750.00",paid cash
+KGT-202609-0143,09/25/2026,Daal Chana 1kg, grocery ,In-store,6,PKR 330.00,"PKR 1,980.00",
+KGT-202609-0123,09/28/2026,Daal Chana 1kg,Grocery,WhatsApp,5,PKR 355.00,"PKR 1,775.00",regular
+KGT-202609-0098,09/24/2026,Butter 200g,,In-store,6,PKR 455.00,"PKR 2,730.00",regular
+KGT-202609-0236,09/25/2026,Cooking Oil 1L,Grocery,Online,3,PKR 570.00,"PKR 1,710.00",credit
+KGT-202609-0238,09/09/2026,Soap 3-pack,Household,In-store,5,,"PKR 1,400.00",paid cash
+KGT-202609-0133,09/17/2026,Namkeen 400g,Snacks,In-store,5,PKR 395.00,"PKR 1,975.00",paid cash
+KGT-202609-0214,09/09/2026,Tea 950g,Beverages,WhatsApp,4,"PKR 1,150.00","PKR 4,600.00",
+KGT-202609-0001,09/10/2026,Atta 10kg, grocery ,WhatsApp,4,"PKR 1,490.00","PKR 5,960.00",
+KGT-202609-0172,09/22/2026,Dishwash Liquid,Household,In-store,-2,PKR 240.00,-PKR 480.00,credit
+KGT-202609-0063,09/22/2026,Chips Large,Snacks,In-store,1,PKR 150.00,PKR 150.00,credit
+KGT-202609-0121,09/23/2026,Hand Wash,Personal Care,WhatsApp,5,PKR 325.00,"PKR 1,625.00",
+KGT-202609-0062,09/16/2026,Soap 3-pack,Household,Online,3,PKR 285.00,PKR 855.00,paid cash
+KGT-202609-0224,09/07/2026,Juice 1L,Beverages,In-store,6,PKR 335.00,"PKR 2,010.00",
+KGT-202609-0231,09/14/2026,Soft Drink 1.5L,Beverages,In-store,4,,PKR 780.00,regular
+KGT-202609-0211,09/01/2026,Milk 1L,Dairy,Online,5,PKR 220.00,"PKR 1,100.00",paid cash
+KGT-202609-0034,09/02/2026,Detergent 1kg,,In-store,5,PKR 610.00,"PKR 3,050.00",regular
+KGT-202609-0072,09/24/2026,Biscuits Family Pack,Snacks,In-store,4,PKR 225.00,PKR 900.00,paid cash
+KGT-202609-0192,09/17/2026,Rice 5kg, grocery ,WhatsApp,2,"PKR 1,625.00","PKR 3,250.00",regular
+KGT-202609-0234,09/14/2026,Toothpaste,Personal Care,In-store,6,,"PKR 1,530.00",
+KGT-202609-0008,09/24/2026,Cooking Oil 1L,Grocery,WhatsApp,6,PKR 555.00,"PKR 3,330.00",regular
+KGT-202609-0085,09/20/2026,Namkeen 400g,Snacks,In-store,2,PKR 395.00,PKR 790.00,regular
+KGT-202609-0146,09/15/2026,Milk 1L,Dairy,In-store,6,PKR 210.00,"PKR 1,260.00",
+KGT-202609-0009,09/06/2026,Namkeen 400g,Snacks,In-store,3,PKR 370.00,"PKR 1,110.00",credit
+KGT-202609-0102,09/22/2026,Daal Chana 1kg,Grocery,In-store,1,PKR 345.00,PKR 345.00,regular
+KGT-202609-0095,09/01/2026,Biscuits Family Pack,Snacks,In-store,-1,PKR 225.00,-PKR 225.00,
+KGT-202609-0237,09/28/2026,Chips Large,Snacks,Online,3,PKR 150.00,PKR 450.00,
+KGT-202609-0108,09/27/2026,Tea 950g,Beverages,In-store,6,"PKR 1,205.00","PKR 7,230.00",credit
+KGT-202609-0219,09/08/2026,Dishwash Liquid,Household,WhatsApp,6,PKR 245.00,"PKR 1,470.00",credit
+KGT-202609-0066,09/15/2026,Milk 1L,Dairy,In-store,1,PKR 210.00,PKR 210.00,credit
+KGT-202609-0031,09/23/2026,Yogurt 500g,Dairy,In-store,3,,PKR 540.00,credit
+KGT-202609-0166,09/15/2026,Hand Wash,Personal Care,In-store,4,PKR 310.00,"PKR 1,240.00",
+KGT-202609-0167,09/04/2026,Detergent 1kg,Household,WhatsApp,2,PKR 615.00,"PKR 1,230.00",
+KGT-202609-0130,09/26/2026,Juice 1L,Beverages,WhatsApp,4,PKR 335.00,"PKR 1,340.00",regular
+KGT-202609-0233,09/10/2026,Soap 3-pack, household ,In-store,5,PKR 275.00,"PKR 1,375.00",
+KGT-202609-0137,09/25/2026,Toothpaste,Personal Care,In-store,1,PKR 255.00,PKR 255.00,
+KGT-202609-0168,09/19/2026,Soap 3-pack,Household,WhatsApp,2,PKR 295.00,PKR 590.00,
+KGT-202609-0190,09/12/2026,Hand Wash,Personal Care,In-store,6,PKR 320.00,"PKR 1,920.00",paid cash
+KGT-202609-0181,09/09/2026,Biscuits Family Pack,Snacks,In-store,1,PKR 215.00,PKR 215.00,credit
+KGT-202609-0090,09/14/2026,Cooking Oil 1L,,In-store,2,PKR 575.00,"PKR 1,150.00",
+KGT-202609-0176,09/26/2026,Rice 5kg,Grocery,WhatsApp,1,"PKR 1,635.00","PKR 1,635.00",credit
+KGT-202609-0115,09/28/2026,Milk 1L,Dairy,In-store,6,PKR 210.00,"PKR 1,260.00",paid cash
+KGT-202609-0112,09/25/2026,Yogurt 500g,Dairy,In-store,2,PKR 175.00,PKR 350.00,
+KGT-202609-0003,09/03/2026,Soap 3-pack,Household,Online,2,PKR 295.00,PKR 590.00,

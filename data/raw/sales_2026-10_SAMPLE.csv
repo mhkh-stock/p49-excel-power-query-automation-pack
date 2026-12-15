@@ -1,0 +1,271 @@
+Invoice,Dated,Item Name,Group,Medium,Qty (pcs),Price,Net Amount
+KGT-202610-0254,22.10.2026,Sugar 1kg,Grocery,ONLINE,3 pcs,Rs. 180.00,Rs. 540.00
+KGT-202610-0046,13.10.2026,Rice 5kg,Grocery,ONLINE,1 pcs,"Rs. 1,625.00","Rs. 1,625.00"
+KGT-202610-0252,10.10.2026,Soap 3-pack,Household,counter ,1 pcs,Rs. 280.00,Rs. 280.00
+KGT-202610-0095,24.10.2026,Biscuits Family Pack,Snacks,counter ,4 pcs,Rs. 215.00,Rs. 860.00
+KGT-202610-0021,28.10.2026,Rice 5kg,GROCERY,ONLINE,4 pcs,"Rs. 1,645.00","Rs. 6,580.00"
+KGT-202610-0170,17.10.2026,Yogurt 500g,Dairy,counter ,5 pcs,Rs. 180.00,Rs. 900.00
+KGT-202610-0006,10.10.2026,Detergent 1kg,Household,counter ,2 pcs,Rs. 615.00,"Rs. 1,230.00"
+KGT-202610-0075,01.10.2026,Yogurt 500g,Dairy,counter ,2 pcs,Rs. 180.00,Rs. 360.00
+KGT-202610-0085,19.10.2026,Cooking Oil 1L,Grocery,counter ,4 pcs,Rs. 585.00,"Rs. 2,340.00"
+KGT-202610-0154,20.10.2026,Dishwash Liquid,Household,wa,4 pcs,Rs. 240.00,Rs. 960.00
+KGT-202610-0232,15.10.2026,Hand Wash,Personal Care,wa,3 pcs,Rs. 310.00,Rs. 930.00
+KGT-202610-0197,10.10.2026,Dishwash Liquid,Household,wa,5 pcs,Rs. 245.00,"Rs. 1,225.00"
+KGT-202610-0240,14.10.2026,Soft Drink 1.5L,Beverages,counter ,2 pcs,Rs. 195.00,Rs. 390.00
+KGT-202610-0123,20.10.2026,Milk 1L,DAIRY,ONLINE,3 pcs,Rs. 210.00,Rs. 630.00
+KGT-202610-0132,07.10.2026,Soap 3-pack,Household,counter ,3 pcs,Rs. 290.00,Rs. 870.00
+KGT-202610-0147,21.10.2026,Chips Large,Snacks,counter ,4 pcs,Rs. 155.00,Rs. 620.00
+KGT-202610-0198,12.10.2026,Sugar 1kg, grocery ,counter ,2 pcs,Rs. 175.00,Rs. 350.00
+KGT-202610-0228,28.10.2026,Milk 1L,Dairy,counter ,2 pcs,Rs. 210.00,Rs. 420.00
+KGT-202610-0245,02.10.2026,Hand Wash,Personal Care,counter ,4 pcs,Rs. 310.00,"Rs. 1,240.00"
+KGT-202610-0027,15.10.2026,Chips Large,Snacks,counter ,5 pcs,Rs. 145.00,Rs. 725.00
+KGT-202610-0100,07.10.2026,Milk 1L,Dairy,wa,2 pcs,Rs. 210.00,Rs. 420.00
+KGT-202610-0155,25.10.2026,Juice 1L,Beverages,counter ,3 pcs,Rs. 325.00,Rs. 975.00
+KGT-202610-0203,06.10.2026,Milk 1L,Dairy,wa,3 pcs,Rs. 210.00,Rs. 630.00
+KGT-202610-0205,08.10.2026,Butter 200g,Dairy,wa,3 pcs,Rs. 480.00,"Rs. 1,440.00"
+KGT-202610-0038,12.10.2026,Namkeen 400g,Snacks,counter ,3 pcs,Rs. 370.00,"Rs. 1,110.00"
+KGT-202610-0180,20.10.2026,Soft Drink 1.5L,Beverages,wa,6 pcs,Rs. 195.00,"Rs. 1,170.00"
+KGT-202610-0224,21.10.2026,Soft Drink 1.5L,Beverages,counter ,6 pcs,Rs. 190.00,"Rs. 1,140.00"
+KGT-202610-0001,01.10.2026,Soft Drink 1.5L, beverages ,wa,3 pcs,Rs. 195.00,Rs. 585.00
+KGT-202610-0183,07.10.2026,Rice 5kg,Grocery,counter ,2 pcs,"Rs. 1,605.00","Rs. 3,210.00"
+KGT-202610-0161,05.10.2026,Yogurt 500g,Dairy,counter ,1 pcs,Rs. 185.00,Rs. 185.00
+KGT-202610-0053,17.10.2026,Hand Wash,Personal Care,counter ,3 pcs,Rs. 305.00,Rs. 915.00
+KGT-202610-0047,05.10.2026,Sugar 1kg,Grocery,counter ,2 pcs,Rs. 175.00,Rs. 350.00
+KGT-202610-0022,09.10.2026,Juice 1L,Beverages,wa,2 pcs,Rs. 325.00,Rs. 650.00
+KGT-202610-0028,20.10.2026,Cooking Oil 1L,,counter ,2 pcs,Rs. 560.00,"Rs. 1,120.00"
+KGT-202610-0041,20.10.2026,Shampoo 340ml,Personal Care,counter ,5 pcs,Rs. 550.00,"Rs. 2,750.00"
+KGT-202610-0174,13.10.2026,Namkeen 400g,Snacks,counter ,1 pcs,Rs. 395.00,Rs. 395.00
+KGT-202610-0167,16.10.2026,Toothpaste,,counter ,4 pcs,Rs. 265.00,"Rs. 1,060.00"
+KGT-202610-0153,06.10.2026,Rice 5kg,Grocery,counter ,4 pcs,"Rs. 1,705.00","Rs. 6,820.00"
+KGT-202610-0226,14.10.2026,Juice 1L,Beverages,counter ,3 pcs,Rs. 310.00,Rs. 930.00
+KGT-202610-0057,10.10.2026,Dishwash Liquid,Household,counter ,5 pcs,Rs. 235.00,"Rs. 1,175.00"
+KGT-202610-0152,17.10.2026,Detergent 1kg,Household,counter ,4 pcs,Rs. 620.00,"Rs. 2,480.00"
+KGT-202610-0215,20.10.2026,Namkeen 400g,Snacks,ONLINE,3 pcs,Rs. 380.00,"Rs. 1,140.00"
+KGT-202610-0160,27.10.2026,Hand Wash,Personal Care,counter ,6 pcs,Rs. 320.00,"Rs. 1,920.00"
+KGT-202610-0066,17.10.2026,Biscuits Family Pack,Snacks,counter ,2 pcs,Rs. 225.00,Rs. 450.00
+KGT-202610-0201,01.10.2026,Tea 950g,Beverages,counter ,5 pcs,"Rs. 1,145.00","Rs. 5,725.00"
+KGT-202610-0231,02.10.2026,Daal Chana 1kg,Grocery,wa,1 pcs,Rs. 345.00,Rs. 345.00
+KGT-202610-0131,16.10.2026,Milk 1L,Dairy,counter ,2 pcs,Rs. 220.00,Rs. 440.00
+KGT-202610-0061,09.10.2026,Detergent 1kg,Household,ONLINE,5 pcs,Rs. 615.00,"Rs. 3,075.00"
+KGT-202610-0091,04.10.2026,Yogurt 500g,DAIRY,counter ,2 pcs,Rs. 190.00,Rs. 380.00
+KGT-202610-0217,24.10.2026,Soft Drink 1.5L,Beverages,counter ,1 pcs,Rs. 185.00,Rs. 185.00
+KGT-202610-0188,12.10.2026,Cooking Oil 1L,Grocery,counter ,1 pcs,Rs. 560.00,Rs. 560.00
+KGT-202610-0040,26.10.2026,Butter 200g,Dairy,counter ,2 pcs,Rs. 450.00,Rs. 900.00
+KGT-202610-0235,17.10.2026,Soap 3-pack,Household,ONLINE,2 pcs,Rs. 280.00,Rs. 560.00
+KGT-202610-0125,17.10.2026,Cooking Oil 1L,Grocery,counter ,1 pcs,Rs. 560.00,Rs. 560.00
+KGT-202610-0086,23.10.2026,Soap 3-pack,Household,counter ,4 pcs,,"Rs. 1,180.00"
+KGT-202610-0166,08.10.2026,Chips Large,Snacks,counter ,1 pcs,Rs. 155.00,Rs. 155.00
+KGT-202610-0025,24.10.2026,Biscuits Family Pack,Snacks,counter ,5 pcs,Rs. 230.00,"Rs. 1,150.00"
+KGT-202610-0195,24.10.2026,Chips Large,Snacks,counter ,2 pcs,,Rs. 300.00
+KGT-202610-0256,20.10.2026,Shampoo 340ml,Personal Care,wa,6 pcs,Rs. 555.00,"Rs. 3,330.00"
+KGT-202610-0077,02.10.2026,Cooking Oil 1L,Grocery,counter ,1 pcs,Rs. 560.00,Rs. 560.00
+KGT-202610-0081,17.10.2026,Biscuits Family Pack,Snacks,counter ,3 pcs,Rs. 215.00,Rs. 645.00
+KGT-202610-0189,02.10.2026,Soft Drink 1.5L,Beverages,counter ,4 pcs,Rs. 200.00,Rs. 800.00
+KGT-202610-0230,27.10.2026,Butter 200g,,wa,1 pcs,Rs. 470.00,Rs. 470.00
+KGT-202610-0127,10.10.2026,Shampoo 340ml,Personal Care,counter ,5 pcs,Rs. 545.00,"Rs. 2,725.00"
+KGT-202610-0242,10.10.2026,Soft Drink 1.5L,Beverages,wa,4 pcs,Rs. 195.00,Rs. 780.00
+KGT-202610-0013,01.10.2026,Tea 950g,Beverages,counter ,1 pcs,"Rs. 1,205.00","Rs. 1,205.00"
+,,,,,,,
+KGT-202610-0156,24.10.2026,Sugar 1kg,GROCERY,wa,5 pcs,Rs. 175.00,Rs. 875.00
+KGT-202610-0190,15.10.2026,Sugar 1kg,Grocery,ONLINE,5 pcs,Rs. 175.00,Rs. 875.00
+KGT-202610-0149,13.10.2026,Toothpaste,Personal Care,counter ,4 pcs,Rs. 270.00,"Rs. 1,080.00"
+KGT-202610-0071,20.10.2026,Shampoo 340ml,Personal Care,counter ,4 pcs,Rs. 530.00,"Rs. 2,120.00"
+KGT-202610-0130,24.10.2026,Yogurt 500g, dairy ,counter ,-1 pcs,Rs. 175.00,-Rs. 175.00
+KGT-202610-0073,04.10.2026,Soap 3-pack,Household,counter ,4 pcs,Rs. 295.00,"Rs. 1,180.00"
+KGT-202610-0176,05.10.2026,Rice 5kg,Grocery,counter ,6 pcs,"Rs. 1,720.00","Rs. 10,320.00"
+KGT-202610-0178,28.10.2026,Daal Chana 1kg,Grocery,ONLINE,2 pcs,Rs. 350.00,Rs. 700.00
+KGT-202610-0138,16.10.2026,Juice 1L,Beverages,counter ,2 pcs,Rs. 315.00,Rs. 630.00
+KGT-202610-0200,14.10.2026,Shampoo 340ml,Personal Care,counter ,1 pcs,Rs. 540.00,Rs. 540.00
+KGT-202610-0214,23.10.2026,Hand Wash,Personal Care,counter ,2 pcs,Rs. 305.00,Rs. 660.00
+KGT-202610-0074,11.10.2026,Sugar 1kg,Grocery,counter ,3 pcs,Rs. 175.00,Rs. 525.00
+KGT-202610-0222,01.10.2026,Butter 200g,Dairy,counter ,6 pcs,Rs. 455.00,"Rs. 2,730.00"
+KGT-202610-0063,04.10.2026,Sugar 1kg,Grocery,wa,5 pcs,Rs. 180.00,Rs. 900.00
+KGT-202610-0186,10.10.2026,Soap 3-pack,Household,counter ,-2 pcs,Rs. 275.00,-Rs. 550.00
+KGT-202610-0207,12.10.2026,Milk 1L,Dairy,wa,3 pcs,Rs. 215.00,Rs. 645.00
+KGT-202610-0065,06.10.2026,Shampoo 340ml,Personal Care,counter ,-1 pcs,Rs. 550.00,-Rs. 550.00
+KGT-202610-0079,28.10.2026,Daal Chana 1kg,Grocery,counter ,4 pcs,Rs. 335.00,"Rs. 1,340.00"
+KGT-202610-0083,24.10.2026,Chips Large,Snacks,counter ,1 pcs,Rs. 150.00,Rs. 150.00
+KGT-202610-0078,02.10.2026,Soft Drink 1.5L,Beverages,counter ,-3 pcs,Rs. 195.00,-Rs. 585.00
+KGT-202610-0251,12.10.2026,Sugar 1kg,Grocery,counter ,1 pcs,Rs. 180.00,Rs. 180.00
+KGT-202610-0110,02.10.2026,Shampoo 340ml, personal care ,ONLINE,1 pcs,Rs. 545.00,Rs. 545.00
+KGT-202610-0019,03.10.2026,Detergent 1kg,Household,ONLINE,2 pcs,Rs. 650.00,"Rs. 1,300.00"
+KGT-202610-0116,28.10.2026,Yogurt 500g,Dairy,ONLINE,2 pcs,Rs. 175.00,Rs. 350.00
+KGT-202610-0241,15.10.2026,Hand Wash,Personal Care,counter ,2 pcs,Rs. 320.00,Rs. 640.00
+KGT-202610-0175,20.10.2026,Namkeen 400g,Snacks,counter ,1 pcs,Rs. 375.00,Rs. 375.00
+KGT-202610-0058,15.10.2026,Biscuits Family Pack,Snacks,wa,1 pcs,Rs. 215.00,Rs. 215.00
+KGT-202610-0182,18.10.2026,Yogurt 500g,Dairy,counter ,3 pcs,Rs. 175.00,Rs. 525.00
+KGT-202610-0011,19.10.2026,Chips Large,Snacks,counter ,1 pcs,Rs. 150.00,Rs. 150.00
+KGT-202610-0014,02.10.2026,Juice 1L,Beverages,ONLINE,4 pcs,Rs. 315.00,"Rs. 1,260.00"
+KGT-202610-0218,19.10.2026,Shampoo 340ml,Personal Care,counter ,2 pcs,Rs. 525.00,"Rs. 1,050.00"
+KGT-202610-0104,24.10.2026,Hand Wash,Personal Care,wa,5 pcs,Rs. 315.00,"Rs. 1,575.00"
+KGT-202610-0048,17.10.2026,Sugar 1kg,Grocery,counter ,3 pcs,Rs. 180.00,Rs. 540.00
+KGT-202610-0194,18.10.2026,Butter 200g,Dairy,counter ,1 pcs,Rs. 485.00,Rs. 485.00
+KGT-202610-0030,02.10.2026,Chips Large, snacks ,wa,5 pcs,Rs. 155.00,Rs. 775.00
+KGT-202610-9001,32/13/2026,Soft Drink 1.5L, beverages ,wa,3 pcs,Rs. 195.00,Rs. 585.00
+KGT-202610-0045,09.10.2026,Namkeen 400g,Snacks,counter ,6 pcs,Rs. 390.00,"Rs. 2,340.00"
+KGT-202610-0096,16.10.2026,Dishwash Liquid,Household,counter ,4 pcs,Rs. 240.00,Rs. 960.00
+KGT-202610-0246,09.10.2026,Biscuits Family Pack,Snacks,counter ,5 pcs,Rs. 220.00,"Rs. 1,100.00"
+KGT-202610-0186,10.10.2026,Soap 3-pack,Household,counter ,-2 pcs,Rs. 275.00,-Rs. 550.00
+KGT-202610-0244,04.10.2026,Rice 5kg,Grocery,wa,3 pcs,"Rs. 1,625.00","Rs. 4,875.00"
+KGT-202610-0119,23.10.2026,Cooking Oil 1L,Grocery,counter ,5 pcs,Rs. 565.00,"Rs. 2,825.00"
+KGT-202610-0017,06.10.2026,Butter 200g,,ONLINE,1 pcs,Rs. 465.00,Rs. 465.00
+KGT-202610-0156,24.10.2026,Sugar 1kg,GROCERY,wa,5 pcs,Rs. 175.00,Rs. 875.00
+KGT-202610-0173,11.10.2026,Rice 5kg,Grocery,wa,4 pcs,"Rs. 1,670.00","Rs. 6,680.00"
+KGT-202610-0114,09.10.2026,Tea 950g,Beverages,counter ,3 pcs,"Rs. 1,205.00","Rs. 3,615.00"
+KGT-202610-0002,11.10.2026,Tea 950g,Beverages,counter ,6 pcs,"Rs. 1,170.00","Rs. 7,020.00"
+KGT-202610-0031,01.10.2026,Milk 1L,Dairy,wa,4 pcs,Rs. 220.00,Rs. 880.00
+KGT-202610-0158,09.10.2026,Sugar 1kg,Grocery,counter ,2 pcs,Rs. 170.00,Rs. 340.00
+KGT-202610-0054,16.10.2026,Yogurt 500g,Dairy,ONLINE,3 pcs,Rs. 180.00,Rs. 540.00
+KGT-202610-0122,23.10.2026,Chips Large,Snacks,ONLINE,4 pcs,Rs. 150.00,Rs. 600.00
+KGT-202610-0199,22.10.2026,Cooking Oil 1L,,ONLINE,3 pcs,Rs. 550.00,"Rs. 1,650.00"
+KGT-202610-0102,02.10.2026,Daal Chana 1kg,Grocery,wa,6 pcs,Rs. 335.00,"Rs. 2,010.00"
+KGT-202610-0196,07.10.2026,Sugar 1kg,Grocery,wa,5 pcs,Rs. 175.00,Rs. 875.00
+KGT-202610-0109,27.10.2026,Namkeen 400g, snacks ,counter ,2 pcs,Rs. 395.00,Rs. 790.00
+KGT-202610-0076,24.10.2026,Butter 200g,Dairy,counter ,5 pcs,Rs. 450.00,"Rs. 2,250.00"
+KGT-202610-0112,16.10.2026,Dishwash Liquid,Household,counter ,1 pcs,Rs. 235.00,Rs. 235.00
+KGT-202610-0067,26.10.2026,Soft Drink 1.5L,Beverages,counter ,6 pcs,Rs. 195.00,"Rs. 1,170.00"
+KGT-202610-0016,25.10.2026,Soap 3-pack,Household,counter ,5 pcs,Rs. 295.00,"Rs. 1,475.00"
+KGT-202610-0087,05.10.2026,Daal Chana 1kg,GROCERY,counter ,5 pcs,Rs. 355.00,"Rs. 1,775.00"
+KGT-202610-0141,19.10.2026,Soap 3-pack,Household,counter ,1 pcs,Rs. 290.00,Rs. 290.00
+KGT-202610-0106,13.10.2026,Daal Chana 1kg,Grocery,counter ,3 pcs,Rs. 345.00,"Rs. 1,035.00"
+KGT-202610-0088,03.10.2026,Dishwash Liquid,Household,ONLINE,4 pcs,Rs. 235.00,Rs. 940.00
+KGT-202610-0193,24.10.2026,Toothpaste,Personal Care,wa,4 pcs,Rs. 260.00,"Rs. 1,040.00"
+KGT-202610-0204,06.10.2026,Milk 1L, dairy ,counter ,2 pcs,Rs. 215.00,Rs. 430.00
+KGT-202610-0185,03.10.2026,Toothpaste,Personal Care,counter ,2 pcs,Rs. 270.00,Rs. 540.00
+KGT-202610-0099,11.10.2026,Rice 5kg,Grocery,ONLINE,5 pcs,"Rs. 1,715.00","Rs. 8,575.00"
+,,,,,,,
+KGT-202610-0010,17.10.2026,Soap 3-pack,,counter ,1 pcs,Rs. 285.00,Rs. 285.00
+KGT-202610-0206,16.10.2026,Chips Large,SNACKS,counter ,6 pcs,,Rs. 870.00
+KGT-202610-0009,05.10.2026,Cooking Oil 1L,Grocery,wa,4 pcs,Rs. 555.00,"Rs. 2,220.00"
+KGT-202610-0145,22.10.2026,Daal Chana 1kg,GROCERY,counter ,3 pcs,Rs. 340.00,"Rs. 1,020.00"
+KGT-202610-0148,01.10.2026,Soap 3-pack,Household,counter ,2 pcs,Rs. 290.00,Rs. 580.00
+KGT-202610-0056,21.10.2026,Biscuits Family Pack,Snacks,counter ,1 pcs,Rs. 220.00,Rs. 220.00
+KGT-202610-0072,06.10.2026,Chips Large,Snacks,counter ,5 pcs,Rs. 155.00,Rs. 775.00
+KGT-202610-0120,21.10.2026,Daal Chana 1kg,Grocery,wa,2 pcs,Rs. 355.00,Rs. 710.00
+KGT-202610-0140,19.10.2026,Rice 5kg,Grocery,counter ,5 pcs,"Rs. 1,665.00","Rs. 8,325.00"
+KGT-202610-0060,23.10.2026,Detergent 1kg,Household,counter ,1 pcs,Rs. 635.00,Rs. 635.00
+KGT-202610-0014,02.10.2026,Juice 1L,Beverages,ONLINE,4 pcs,Rs. 315.00,"Rs. 1,260.00"
+KGT-202610-0229,07.10.2026,Rice 5kg,Grocery,ONLINE,4 pcs,"Rs. 1,670.00","Rs. 6,680.00"
+KGT-202610-0162,28.10.2026,Dishwash Liquid,Household,counter ,2 pcs,Rs. 235.00,Rs. 470.00
+KGT-202610-0037,17.10.2026,Butter 200g,Dairy,counter ,2 pcs,Rs. 455.00,Rs. 910.00
+KGT-202610-0133,15.10.2026,Milk 1L,Dairy,counter ,5 pcs,Rs. 210.00,"Rs. 1,050.00"
+KGT-202610-0165,05.10.2026,Butter 200g,Dairy,ONLINE,4 pcs,Rs. 450.00,"Rs. 1,800.00"
+KGT-202610-0024,15.10.2026,Daal Chana 1kg,,counter ,5 pcs,Rs. 355.00,"Rs. 1,775.00"
+KGT-202610-0007,16.10.2026,Sugar 1kg,Grocery,counter ,4 pcs,Rs. 175.00,Rs. 700.00
+KGT-202610-0090,12.10.2026,Butter 200g,Dairy,counter ,2 pcs,Rs. 470.00,Rs. 940.00
+KGT-202610-0233,08.10.2026,Soft Drink 1.5L,Beverages,counter ,5 pcs,Rs. 200.00,"Rs. 1,000.00"
+KGT-202610-0126,27.10.2026,Atta 10kg,Grocery,counter ,1 pcs,"Rs. 1,465.00","Rs. 1,465.00"
+KGT-202610-0093,02.10.2026,Soft Drink 1.5L,Beverages,ONLINE,3 pcs,Rs. 200.00,Rs. 600.00
+KGT-202610-0249,18.10.2026,Dishwash Liquid,Household,ONLINE,5 pcs,Rs. 240.00,"Rs. 1,200.00"
+KGT-202610-0202,22.10.2026,Cooking Oil 1L,Grocery,counter ,1 pcs,Rs. 555.00,Rs. 555.00
+KGT-202610-0128,01.10.2026,Shampoo 340ml,Personal Care,counter ,5 pcs,Rs. 535.00,"Rs. 2,675.00"
+KGT-202610-0049,19.10.2026,Butter 200g,Dairy,counter ,5 pcs,Rs. 465.00,"Rs. 2,325.00"
+KGT-202610-0117,11.10.2026,Dishwash Liquid,Household,counter ,3 pcs,Rs. 250.00,Rs. 750.00
+KGT-202610-0157,06.10.2026,Cooking Oil 1L,Grocery,counter ,5 pcs,Rs. 575.00,"Rs. 2,875.00"
+KGT-202610-0136,24.10.2026,Milk 1L,Dairy,counter ,1 pcs,Rs. 215.00,Rs. 215.00
+KGT-202610-0084,14.10.2026,Butter 200g,DAIRY,counter ,6 pcs,,"Rs. 2,760.00"
+KGT-202610-0111,25.10.2026,Tea 950g, beverages ,wa,3 pcs,"Rs. 1,165.00","Rs. 3,495.00"
+KGT-202610-0187,24.10.2026,Biscuits Family Pack,Snacks,ONLINE,6 pcs,Rs. 215.00,"Rs. 1,290.00"
+KGT-202610-0089,19.10.2026,Butter 200g,Dairy,wa,3 pcs,Rs. 455.00,"Rs. 1,365.00"
+KGT-202610-0129,07.10.2026,Soft Drink 1.5L,,wa,2 pcs,Rs. 195.00,Rs. 390.00
+KGT-202610-0003,27.10.2026,Toothpaste,Personal Care,ONLINE,1 pcs,Rs. 260.00,Rs. 260.00
+KGT-202610-0118,18.10.2026,Juice 1L,Beverages,wa,3 pcs,Rs. 310.00,Rs. 930.00
+KGT-202610-0144,04.10.2026,Tea 950g,Beverages,counter ,6 pcs,"Rs. 1,225.00","Rs. 7,350.00"
+KGT-202610-0248,16.10.2026,Daal Chana 1kg,Grocery,counter ,2 pcs,Rs. 355.00,Rs. 710.00
+KGT-202610-0103,14.10.2026,Chips Large,Snacks,counter ,1 pcs,Rs. 155.00,Rs. 155.00
+KGT-202610-0092,10.10.2026,Rice 5kg,Grocery,ONLINE,3 pcs,"Rs. 1,660.00","Rs. 4,980.00"
+KGT-202610-0033,05.10.2026,Namkeen 400g,Snacks,counter ,6 pcs,Rs. 375.00,"Rs. 2,250.00"
+KGT-202610-0140,19.10.2026,Rice 5kg,Grocery,counter ,5 pcs,"Rs. 1,665.00","Rs. 8,325.00"
+KGT-202610-0239,28.10.2026,Toothpaste,Personal Care,counter ,6 pcs,Rs. 275.00,"Rs. 1,650.00"
+KGT-202610-0227,08.10.2026,Juice 1L,Beverages,counter ,3 pcs,Rs. 330.00,Rs. 990.00
+KGT-202610-0115,05.10.2026,Daal Chana 1kg,Grocery,wa,3 pcs,Rs. 350.00,"Rs. 1,050.00"
+,27.10.2026,Toothpaste,Personal Care,ONLINE,1 pcs,Rs. 260.00,Rs. 260.00
+KGT-202610-0134,05.10.2026,Yogurt 500g,Dairy,counter ,1 pcs,Rs. 190.00,Rs. 190.00
+KGT-202610-0225,02.10.2026,Cooking Oil 1L,Grocery,counter ,6 pcs,Rs. 580.00,"Rs. 3,480.00"
+KGT-202610-0004,22.10.2026,Dishwash Liquid,Household,wa,4 pcs,Rs. 240.00,Rs. 960.00
+KGT-202610-0113,25.10.2026,Dishwash Liquid,Household,wa,2 pcs,Rs. 250.00,Rs. 500.00
+KGT-202610-0236,02.10.2026,Atta 10kg,Grocery,wa,4 pcs,"Rs. 1,435.00","Rs. 5,740.00"
+KGT-202610-0097,06.10.2026,Namkeen 400g,Snacks,wa,6 pcs,Rs. 400.00,"Rs. 2,400.00"
+KGT-202610-0234,19.10.2026,Sugar 1kg,Grocery,counter ,5 pcs,Rs. 175.00,Rs. 875.00
+KGT-202610-0211,20.10.2026,Sugar 1kg,Grocery,ONLINE,3 pcs,Rs. 175.00,Rs. 525.00
+KGT-202610-0168,02.10.2026,Rice 5kg,Grocery,counter ,4 pcs,"Rs. 1,685.00","Rs. 6,740.00"
+KGT-202610-0221,17.10.2026,Soft Drink 1.5L,Beverages,counter ,2 pcs,Rs. 195.00,Rs. 390.00
+KGT-202610-0059,28.10.2026,Milk 1L,Dairy,ONLINE,3 pcs,Rs. 205.00,Rs. 615.00
+KGT-202610-0243,19.10.2026,Sugar 1kg,Grocery,counter ,3 pcs,Rs. 180.00,Rs. 540.00
+KGT-202610-0163,08.10.2026,Rice 5kg,Grocery,ONLINE,3 pcs,"Rs. 1,715.00","Rs. 5,145.00"
+KGT-202610-0209,01.10.2026,Biscuits Family Pack,Snacks,counter ,5 pcs,Rs. 220.00,"Rs. 1,100.00"
+KGT-202610-0005,01.10.2026,Cooking Oil 1L,Grocery,wa,3 pcs,Rs. 570.00,"Rs. 1,710.00"
+KGT-202610-0023,15.10.2026,Namkeen 400g,Snacks,counter ,3 pcs,Rs. 390.00,"Rs. 1,170.00"
+KGT-202610-0105,07.10.2026,Daal Chana 1kg,Grocery,counter ,2 pcs,,Rs. 680.00
+KGT-202610-0059,28.10.2026,Milk 1L,Dairy,ONLINE,3 pcs,Rs. 205.00,Rs. 615.00
+KGT-202610-0121,16.10.2026,Rice 5kg,,counter ,1 pcs,"Rs. 1,675.00","Rs. 1,675.00"
+KGT-202610-0146,07.10.2026,Tea 950g,Beverages,counter ,4 pcs,"Rs. 1,155.00","Rs. 4,620.00"
+KGT-202610-0032,14.10.2026,Soft Drink 1.5L,BEVERAGES,counter ,4 pcs,Rs. 190.00,Rs. 760.00
+,,,,,,,
+KGT-202610-0020,09.10.2026,Sugar 1kg,Grocery,counter ,6 pcs,Rs. 175.00,"Rs. 1,050.00"
+KGT-202610-0171,14.10.2026,Dishwash Liquid,Household,ONLINE,6 pcs,Rs. 250.00,"Rs. 1,500.00"
+KGT-202610-0080,10.10.2026,Toothpaste,Personal Care,wa,-3 pcs,Rs. 255.00,-Rs. 765.00
+KGT-202610-0043,28.10.2026,Detergent 1kg,Household,counter ,1 pcs,Rs. 630.00,Rs. 630.00
+KGT-202610-0008,08.10.2026,Toothpaste,Personal Care,counter ,5 pcs,Rs. 265.00,"Rs. 1,325.00"
+KGT-202610-0035,24.10.2026,Atta 10kg,Grocery,counter ,1 pcs,"Rs. 1,425.00","Rs. 1,425.00"
+KGT-202610-0172,22.10.2026,Toothpaste,Personal Care,counter ,5 pcs,Rs. 270.00,"Rs. 1,350.00"
+KGT-202610-0055,21.10.2026,Atta 10kg,Grocery,wa,4 pcs,"Rs. 1,440.00","Rs. 5,760.00"
+KGT-202610-0029,25.10.2026,Milk 1L,DAIRY,counter ,3 pcs,Rs. 215.00,Rs. 645.00
+KGT-202610-0052,11.10.2026,Shampoo 340ml,Personal Care,wa,3 pcs,Rs. 565.00,"Rs. 1,695.00"
+KGT-202610-0012,12.10.2026,Namkeen 400g,Snacks,counter ,5 pcs,Rs. 375.00,"Rs. 1,875.00"
+KGT-202610-0137,13.10.2026,Soft Drink 1.5L,Beverages,counter ,2 pcs,Rs. 195.00,Rs. 390.00
+KGT-202610-0181,17.10.2026,Daal Chana 1kg,Grocery,counter ,4 pcs,Rs. 355.00,"Rs. 1,420.00"
+KGT-202610-0223,23.10.2026,Detergent 1kg,Household,counter ,5 pcs,Rs. 645.00,"Rs. 3,225.00"
+KGT-202610-0164,03.10.2026,Soft Drink 1.5L,Beverages,counter ,2 pcs,,Rs. 390.00
+KGT-202610-0068,07.10.2026,Chips Large,Snacks,ONLINE,3 pcs,Rs. 150.00,Rs. 450.00
+KGT-202610-0177,28.10.2026,Dishwash Liquid,Household,counter ,3 pcs,Rs. 235.00,Rs. 705.00
+KGT-202610-0184,28.10.2026,Rice 5kg,Grocery,wa,3 pcs,"Rs. 1,675.00","Rs. 5,025.00"
+KGT-202610-0169,19.10.2026,Yogurt 500g,Dairy,wa,5 pcs,Rs. 175.00,Rs. 875.00
+KGT-202610-0250,27.10.2026,Chips Large,Snacks,wa,3 pcs,Rs. 145.00,Rs. 435.00
+KGT-202610-0044,09.10.2026,Soft Drink 1.5L,Beverages,wa,6 pcs,Rs. 200.00,"Rs. 1,200.00"
+KGT-202610-0069,17.10.2026,Milk 1L,Dairy,wa,1 pcs,Rs. 210.00,Rs. 210.00
+KGT-202610-0147,21.10.2026,Chips Large,Snacks,counter ,4 pcs,Rs. 155.00,Rs. 620.00
+KGT-202610-0253,28.10.2026,Shampoo 340ml,Personal Care,counter ,1 pcs,Rs. 525.00,Rs. 525.00
+KGT-202610-0098,13.10.2026,Namkeen 400g, snacks ,counter ,-1 pcs,Rs. 385.00,-Rs. 385.00
+KGT-202610-9004,22.10.2026,Mystery Item X,,wa,4 pcs,Rs. 240.00,Rs. 960.00
+KGT-202610-0179,13.10.2026,Atta 10kg,Grocery,wa,3 pcs,"Rs. 1,470.00","Rs. 4,410.00"
+KGT-202610-0255,09.10.2026,Soft Drink 1.5L,Beverages,counter ,6 pcs,Rs. 185.00,"Rs. 1,110.00"
+KGT-202610-0042,16.10.2026,Hand Wash,Personal Care,counter ,1 pcs,Rs. 325.00,Rs. 325.00
+KGT-202610-0050,10.10.2026,Juice 1L,Beverages,ONLINE,6 pcs,Rs. 335.00,"Rs. 2,010.00"
+KGT-202610-0151,27.10.2026,Milk 1L,Dairy,ONLINE,5 pcs,Rs. 210.00,"Rs. 1,050.00"
+KGT-202610-0159,18.10.2026,Milk 1L,Dairy,counter ,3 pcs,Rs. 210.00,Rs. 630.00
+KGT-202610-0108,09.10.2026,Dishwash Liquid,Household,counter ,5 pcs,Rs. 240.00,"Rs. 1,200.00"
+KGT-202610-0064,20.10.2026,Daal Chana 1kg,Grocery,ONLINE,4 pcs,Rs. 340.00,"Rs. 1,360.00"
+KGT-202610-0143,23.10.2026,Dishwash Liquid,Household,counter ,1 pcs,Rs. 240.00,Rs. 240.00
+KGT-202610-0257,01.10.2026,Biscuits Family Pack,Snacks,counter ,1 pcs,Rs. 230.00,Rs. 230.00
+KGT-202610-0191,26.10.2026,Sugar 1kg,Grocery,counter ,5 pcs,Rs. 180.00,Rs. 900.00
+KGT-202610-0208,19.10.2026,Dishwash Liquid, household ,counter ,4 pcs,Rs. 235.00,Rs. 940.00
+KGT-202610-0015,04.10.2026,Soap 3-pack,Household,counter ,1 pcs,Rs. 290.00,Rs. 290.00
+KGT-202610-0150,08.10.2026,Sugar 1kg,Grocery,counter ,5 pcs,Rs. 180.00,Rs. 900.00
+KGT-202610-0216,06.10.2026,Soap 3-pack,Household,counter ,3 pcs,Rs. 295.00,Rs. 885.00
+KGT-202610-0018,19.10.2026,Tea 950g,Beverages,counter ,4 pcs,"Rs. 1,205.00","Rs. 4,820.00"
+KGT-202610-0070,04.10.2026,Soap 3-pack,Household,wa,5 pcs,Rs. 295.00,"Rs. 1,475.00"
+KGT-202610-0082,11.10.2026,Namkeen 400g,Snacks,wa,2 pcs,Rs. 375.00,Rs. 750.00
+KGT-202610-0213,15.10.2026,Namkeen 400g,Snacks,wa,2 pcs,Rs. 385.00,Rs. 770.00
+KGT-202610-0026,22.10.2026,Detergent 1kg,Household,counter ,6 pcs,Rs. 640.00,"Rs. 3,840.00"
+KGT-202610-0101,25.10.2026,Daal Chana 1kg,Grocery,counter ,6 pcs,Rs. 340.00,"Rs. 2,040.00"
+KGT-202610-0210,07.10.2026,Daal Chana 1kg,Grocery,ONLINE,1 pcs,Rs. 340.00,Rs. 340.00
+KGT-202610-0051,24.10.2026,Sugar 1kg,Grocery,counter ,4 pcs,Rs. 185.00,Rs. 740.00
+KGT-202610-9002,11.10.2026,Tea 950g,Beverages,counter ,0 pcs,"Rs. 1,170.00",Rs. 0.00
+KGT-202610-0212,27.10.2026,Hand Wash, personal care ,ONLINE,2 pcs,Rs. 320.00,Rs. 640.00
+KGT-202610-0094,18.10.2026,Juice 1L,Beverages,counter ,3 pcs,Rs. 330.00,Rs. 990.00
+KGT-202610-0142,05.10.2026,Biscuits Family Pack,Snacks,counter ,5 pcs,Rs. 230.00,"Rs. 1,150.00"
+KGT-202610-0135,07.10.2026,Yogurt 500g,Dairy,counter ,1 pcs,Rs. 175.00,Rs. 175.00
+KGT-202610-0039,14.10.2026,Cooking Oil 1L,Grocery,ONLINE,3 pcs,Rs. 585.00,"Rs. 1,755.00"
+KGT-202610-0062,26.10.2026,Juice 1L,Beverages,counter ,1 pcs,Rs. 320.00,Rs. 320.00
+KGT-202610-0034,12.10.2026,Dishwash Liquid,Household,wa,5 pcs,Rs. 240.00,"Rs. 1,200.00"
+KGT-202610-0219,12.10.2026,Cooking Oil 1L,Grocery,counter ,3 pcs,Rs. 545.00,"Rs. 1,635.00"
+KGT-202610-0192,17.10.2026,Shampoo 340ml,Personal Care,counter ,1 pcs,Rs. 540.00,Rs. 540.00
+KGT-202610-0124,18.10.2026,Milk 1L,Dairy,counter ,1 pcs,Rs. 215.00,Rs. 215.00
+KGT-202610-0036,14.10.2026,Butter 200g,Dairy,ONLINE,3 pcs,Rs. 470.00,"Rs. 1,410.00"
+KGT-202610-0107,03.10.2026,Tea 950g,Beverages,ONLINE,2 pcs,"Rs. 1,230.00","Rs. 2,460.00"
+KGT-202610-0238,20.10.2026,Dishwash Liquid,Household,counter ,6 pcs,Rs. 245.00,"Rs. 1,470.00"
+KGT-202610-0220,16.10.2026,Juice 1L,Beverages,wa,2 pcs,Rs. 320.00,Rs. 640.00
+KGT-202610-0247,14.10.2026,Atta 10kg,Grocery,wa,3 pcs,"Rs. 1,445.00","Rs. 4,335.00"
+KGT-202610-0237,08.10.2026,Rice 5kg,Grocery,counter ,6 pcs,"Rs. 1,620.00","Rs. 9,720.00"
+KGT-202610-0139,15.10.2026,Milk 1L,Dairy,counter ,5 pcs,Rs. 210.00,"Rs. 1,050.00"

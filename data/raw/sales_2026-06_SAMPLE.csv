@@ -1,0 +1,219 @@
+Order ID,Date,Item,Category,Channel,Qty,Unit Price (Rs),Amount
+KGT-202606-9002,2026-06-08,Biscuits Family Pack,Snacks,Online,0,Rs 225,Rs 0
+KGT-202606-0090,2026-06-06,Detergent 1kg,Household,Counter,2,Rs 630,"Rs 1,260"
+KGT-202606-0157,2026-06-26,Chips Large,Snacks,Counter,1,Rs 155,Rs 155
+KGT-202606-0037,2026-06-22,Toothpaste,Personal Care,Counter,1,Rs 265,Rs 265
+KGT-202606-0002,2026-06-08,Biscuits Family Pack,Snacks,Online,5,Rs 225,"Rs 1,125"
+KGT-202606-0180,2026-06-07,Soap 3-pack,Household,Counter,5,Rs 280,"Rs 1,400"
+KGT-202606-0163,2026-06-04,Soft Drink 1.5L,Beverages,WhatsApp,5,Rs 200,"Rs 1,000"
+KGT-202606-0004,2026-06-21,Hand Wash,Personal Care,WhatsApp,2,Rs 320,Rs 640
+,2026-06-25,Daal Chana 1kg,Grocery,Counter,3,Rs 330,Rs 990
+KGT-202606-0175,2026-06-28,Soap 3-pack,Household,Counter,3,Rs 280,Rs 890
+KGT-202606-0190,2026-06-13,Milk 1L,Dairy,Counter,1,Rs 205,Rs 205
+KGT-202606-0018,2026-06-25,Soft Drink 1.5L,,Counter,6,Rs 195,"Rs 1,170"
+KGT-202606-0154,2026-06-25,Soft Drink 1.5L,Beverages,WhatsApp,6,Rs 185,"Rs 1,110"
+KGT-202606-0114,2026-06-11,Tea 950g,,WhatsApp,2,"Rs 1,185","Rs 2,370"
+KGT-202606-0153,2026-06-13,Detergent 1kg,Household,Counter,1,Rs 625,Rs 625
+KGT-202606-0133,2026-06-12,Yogurt 500g,Dairy,WhatsApp,4,Rs 180,Rs 720
+KGT-202606-0063,2026-06-16,Soap 3-pack,Household,WhatsApp,1,Rs 285,Rs 285
+KGT-202606-0195,2026-06-26,Soap 3-pack,Household,Online,1,Rs 290,Rs 290
+KGT-202606-0026,2026-06-18,Butter 200g,Dairy,Counter,1,Rs 455,Rs 455
+KGT-202606-0012,2026-06-09,Daal Chana 1kg,Grocery,Counter,1,Rs 350,Rs 350
+KGT-202606-0167,2026-06-25,Soap 3-pack,Household,Counter,4,Rs 275,"Rs 1,100"
+KGT-202606-0109,2026-06-08,Hand Wash,Personal Care,Counter,6,Rs 300,"Rs 1,800"
+KGT-202606-0104,2026-06-10,Shampoo 340ml,Personal Care,Counter,1,Rs 560,Rs 610
+KGT-202606-0152,2026-06-10,Atta 10kg,Grocery,Counter,2,"Rs 1,490","Rs 2,980"
+KGT-202606-9004,2026-06-21,Mystery Item X,,WhatsApp,2,Rs 320,Rs 640
+KGT-202606-0138,2026-06-15,Butter 200g,Dairy,Counter,6,Rs 475,"Rs 2,850"
+KGT-202606-0053,2026-06-24,Hand Wash,Personal Care,Online,2,Rs 305,Rs 610
+KGT-202606-0066,2026-06-19,Toothpaste,Personal Care,Counter,4,Rs 270,"Rs 1,180"
+KGT-202606-0006,2026-06-01,Detergent 1kg,,Counter,5,Rs 650,"Rs 3,250"
+KGT-202606-0117,2026-06-09,Daal Chana 1kg,Grocery,Counter,2,Rs 335,Rs 670
+KGT-202606-0067,2026-06-25,Shampoo 340ml,Personal Care,Counter,1,Rs 565,Rs 565
+KGT-202606-0159,2026-06-03,Soap 3-pack,Household,Counter,6,Rs 270,"Rs 1,620"
+KGT-202606-0079,2026-06-11,Tea 950g,,WhatsApp,4,"Rs 1,240","Rs 4,960"
+KGT-202606-0162,2026-06-01,Soft Drink 1.5L,Beverages,Counter,6,Rs 200,"Rs 1,200"
+KGT-202606-0197,2026-06-24,Biscuits Family Pack,Snacks,Online,4,Rs 225,Rs 900
+KGT-202606-0170,2026-06-01,Toothpaste,Personal Care,Online,4,Rs 265,"Rs 1,060"
+KGT-202606-0158,2026-06-25,Milk 1L,Dairy,Counter,2,Rs 215,Rs 430
+KGT-202606-0199,2026-06-28,Yogurt 500g,Dairy,WhatsApp,2,Rs 180,Rs 360
+KGT-202606-0188,2026-06-23,Chips Large,Snacks,WhatsApp,5,Rs 150,Rs 750
+KGT-202606-0102,2026-06-13,Dishwash Liquid,Household,Counter,4,Rs 240,Rs 960
+KGT-202606-0080,2026-06-05,Chips Large,Snacks,Counter,2,Rs 155,Rs 310
+KGT-202606-0074,2026-06-03,Dishwash Liquid,Household,Counter,6,Rs 235,"Rs 1,410"
+KGT-202606-0129,2026-06-26,Rice 5kg,Grocery,Counter,4,"Rs 1,670","Rs 6,680"
+KGT-202606-0122,2026-06-22,Rice 5kg,Grocery,Counter,4,"Rs 1,695","Rs 6,780"
+KGT-202606-0164,2026-06-16,Soft Drink 1.5L,Beverages,Counter,2,Rs 185,Rs 370
+KGT-202606-0118,2026-06-08,Rice 5kg,GROCERY,Counter,2,"Rs 1,690","Rs 3,380"
+KGT-202606-0127,2026-06-15,Butter 200g,Dairy,Counter,1,Rs 475,Rs 475
+KGT-202606-0119,2026-06-09,Tea 950g,Beverages,Counter,6,"Rs 1,180","Rs 7,080"
+KGT-202606-0126,2026-06-28,Soap 3-pack,Household,Online,2,Rs 275,Rs 550
+KGT-202606-0187,2026-06-25,Namkeen 400g,Snacks,Counter,6,Rs 375,"Rs 2,250"
+KGT-202606-0113,2026-06-19,Atta 10kg,Grocery,Counter,1,"Rs 1,445","Rs 1,445"
+KGT-202606-0088,2026-06-26,Dishwash Liquid,Household,Counter,5,Rs 245,"Rs 1,225"
+KGT-202606-0130,2026-06-17,Tea 950g,Beverages,WhatsApp,5,"Rs 1,240","Rs 6,200"
+,,,,,,,
+KGT-202606-0202,2026-06-18,Atta 10kg,Grocery,Counter,1,"Rs 1,510","Rs 1,510"
+KGT-202606-0092,2026-06-10,Biscuits Family Pack,Snacks,Counter,2,Rs 220,Rs 440
+KGT-202606-0091,2026-06-02,Soap 3-pack,Household,Counter,4,Rs 290,"Rs 1,160"
+KGT-202606-0044,2026-06-09,Namkeen 400g,Snacks,Counter,1,Rs 390,Rs 390
+KGT-202606-0160,2026-06-27,Soft Drink 1.5L,Beverages,Online,6,Rs 190,"Rs 1,140"
+KGT-202606-0148,2026-06-02,Cooking Oil 1L,Grocery,Counter,2,Rs 570,"Rs 1,140"
+KGT-202606-0013,2026-06-01,Namkeen 400g, snacks ,Counter,2,Rs 385,Rs 770
+KGT-202606-0115,2026-06-16,Toothpaste,Personal Care,Counter,1,Rs 265,Rs 265
+KGT-202606-0107,2026-06-12,Soft Drink 1.5L,Beverages,Counter,6,Rs 195,"Rs 1,170"
+KGT-202606-0033,2026-06-12,Dishwash Liquid,Household,Counter,5,Rs 250,"Rs 1,250"
+KGT-202606-0116,2026-06-04,Soft Drink 1.5L,Beverages,Counter,4,Rs 190,Rs 760
+KGT-202606-0056,2026-06-22,Toothpaste,Personal Care,WhatsApp,1,Rs 265,Rs 265
+KGT-202606-0031,2026-06-17,Chips Large,Snacks,Online,2,Rs 155,Rs 310
+KGT-202606-0101,2026-06-04,Shampoo 340ml,Personal Care,Counter,1,Rs 540,Rs 540
+KGT-202606-0181,2026-06-24,Cooking Oil 1L,Grocery,Counter,6,Rs 565,"Rs 3,390"
+KGT-202606-0011,2026-06-24,Shampoo 340ml,Personal Care,Counter,5,Rs 565,"Rs 2,825"
+KGT-202606-0128,2026-06-14,Atta 10kg,Grocery,WhatsApp,1,"Rs 1,495","Rs 1,495"
+KGT-202606-0086,2026-06-10,Milk 1L,Dairy,Counter,4,Rs 205,Rs 820
+KGT-202606-0060,2026-06-20,Milk 1L,Dairy,WhatsApp,2,Rs 210,Rs 420
+KGT-202606-0124,2026-06-23,Juice 1L,Beverages,Online,6,Rs 330,"Rs 1,980"
+KGT-202606-0105,2026-06-14,Milk 1L,Dairy,Counter,5,Rs 205,"Rs 1,025"
+KGT-202606-0028,2026-06-12,Chips Large,Snacks,Counter,5,Rs 155,Rs 775
+KGT-202606-0169,2026-06-17,Rice 5kg,,Counter,-3,"Rs 1,685","-Rs 5,055"
+KGT-202606-0062,2026-06-18,Dishwash Liquid,Household,WhatsApp,6,Rs 250,"Rs 1,500"
+KGT-202606-0147,2026-06-03,Chips Large,Snacks,Counter,2,Rs 155,Rs 310
+KGT-202606-9001,32/13/2026,Sugar 1kg,Grocery,Counter,3,Rs 175,Rs 525
+KGT-202606-0168,2026-06-24,Hand Wash,Personal Care,Online,2,Rs 305,Rs 610
+KGT-202606-0020,2026-06-08,Daal Chana 1kg,Grocery,Counter,1,Rs 350,Rs 350
+KGT-202606-0043,2026-06-10,Rice 5kg,Grocery,Counter,5,"Rs 1,725","Rs 8,625"
+KGT-202606-0122,2026-06-22,Rice 5kg,Grocery,Counter,4,"Rs 1,695","Rs 6,780"
+KGT-202606-0046,2026-06-19,Daal Chana 1kg,Grocery,WhatsApp,3,Rs 330,Rs 990
+KGT-202606-0144,2026-06-19,Butter 200g,Dairy,Counter,1,Rs 485,Rs 485
+KGT-202606-0134,2026-06-09,Soap 3-pack,Household,WhatsApp,-3,Rs 285,-Rs 855
+KGT-202606-0005,2026-06-19,Daal Chana 1kg,Grocery,Counter,3,Rs 345,"Rs 1,035"
+KGT-202606-0064,2026-06-19,Biscuits Family Pack,Snacks,Online,1,Rs 215,Rs 215
+KGT-202606-0139,2026-06-12,Butter 200g,Dairy,Counter,2,Rs 450,Rs 900
+KGT-202606-0146,2026-06-28,Detergent 1kg,Household,Counter,6,Rs 645,"Rs 3,870"
+KGT-202606-0135,2026-06-13,Atta 10kg,Grocery,Counter,1,"Rs 1,445","Rs 1,445"
+KGT-202606-0070,2026-06-01,Tea 950g, beverages ,Counter,5,"Rs 1,180","Rs 5,900"
+KGT-202606-0076,2026-06-23,Tea 950g,Beverages,Counter,6,"Rs 1,230","Rs 7,380"
+KGT-202606-0108,2026-06-18,Yogurt 500g,Dairy,Online,1,Rs 180,Rs 180
+KGT-202606-0087,2026-06-01,Daal Chana 1kg,Grocery,WhatsApp,4,Rs 350,"Rs 1,400"
+KGT-202606-0029,2026-06-13,Sugar 1kg,Grocery,Counter,5,Rs 175,Rs 975
+KGT-202606-0132,2026-06-16,Detergent 1kg,Household,Online,4,Rs 635,"Rs 2,540"
+KGT-202606-0201,2026-06-01,Soft Drink 1.5L,Beverages,WhatsApp,1,Rs 190,Rs 190
+KGT-202606-0024,2026-06-08,Atta 10kg,Grocery,Counter,3,"Rs 1,450","Rs 4,350"
+KGT-202606-0009,2026-06-08,Sugar 1kg,Grocery,Counter,6,Rs 185,"Rs 1,110"
+KGT-202606-0178,2026-06-26,Toothpaste,Personal Care,WhatsApp,2,Rs 265,Rs 530
+KGT-202606-0203,2026-06-21,Atta 10kg,Grocery,Counter,4,"Rs 1,450","Rs 5,800"
+KGT-202606-0038,2026-06-27,Milk 1L,Dairy,WhatsApp,1,Rs 210,Rs 210
+KGT-202606-0040,2026-06-28,Soft Drink 1.5L,Beverages,Counter,2,Rs 190,Rs 380
+KGT-202606-0192,2026-06-19,Soap 3-pack,Household,Counter,2,Rs 290,Rs 580
+KGT-202606-0184,2026-06-23,Soft Drink 1.5L,Beverages,Counter,6,Rs 195,"Rs 1,170"
+KGT-202606-0052,2026-06-14,Milk 1L,Dairy,Counter,6,Rs 205,"Rs 1,230"
+,,,,,,,
+KGT-202606-0141,2026-06-18,Juice 1L,,Counter,2,Rs 330,Rs 660
+KGT-202606-0193,2026-06-12,Cooking Oil 1L,Grocery,Online,4,Rs 555,"Rs 2,220"
+KGT-202606-0123,2026-06-12,Rice 5kg,Grocery,Counter,3,"Rs 1,725","Rs 5,175"
+KGT-202606-0069,2026-06-09,Yogurt 500g,Dairy,Counter,1,Rs 175,Rs 175
+KGT-202606-0022,2026-06-24,Biscuits Family Pack,,WhatsApp,6,Rs 220,"Rs 1,320"
+KGT-202606-0173,2026-06-07,Shampoo 340ml,,Counter,2,Rs 545,"Rs 1,090"
+KGT-202606-0172,2026-06-18,Hand Wash,Personal Care,Counter,5,Rs 315,"Rs 1,575"
+KGT-202606-0061,2026-06-20,Yogurt 500g,Dairy,WhatsApp,3,Rs 175,Rs 525
+KGT-202606-0143,2026-06-10,Cooking Oil 1L,Grocery,Counter,4,Rs 580,"Rs 2,320"
+KGT-202606-0111,2026-06-01,Tea 950g,Beverages,Counter,5,"Rs 1,195","Rs 5,975"
+KGT-202606-0071,2026-06-08,Juice 1L,Beverages,Counter,3,Rs 325,Rs 975
+KGT-202606-0140,2026-06-08,Soft Drink 1.5L,Beverages,Counter,4,Rs 185,Rs 740
+KGT-202606-0015,2026-06-06,Chips Large,Snacks,Counter,4,Rs 155,Rs 620
+KGT-202606-0077,2026-06-09,Daal Chana 1kg,GROCERY,Counter,5,Rs 345,"Rs 1,725"
+KGT-202606-0189,2026-06-19,Hand Wash,Personal Care,Counter,4,Rs 300,"Rs 1,200"
+KGT-202606-0183,2026-06-25,Hand Wash,Personal Care,Counter,4,Rs 320,"Rs 1,230"
+KGT-202606-0149,2026-06-19,Soap 3-pack,Household,Counter,2,Rs 290,Rs 580
+KGT-202606-0174,2026-06-21,Toothpaste,Personal Care,Counter,4,Rs 260,"Rs 1,040"
+KGT-202606-0099,2026-06-10,Juice 1L,Beverages,Counter,1,Rs 320,Rs 320
+KGT-202606-0010,2026-06-04,Shampoo 340ml,Personal Care,Counter,6,Rs 540,"Rs 3,240"
+KGT-202606-0028,2026-06-12,Chips Large,Snacks,Counter,5,Rs 155,Rs 775
+KGT-202606-0023,2026-06-13,Namkeen 400g,Snacks,Counter,2,Rs 370,Rs 740
+KGT-202606-0137,2026-06-27,Soap 3-pack,Household,Counter,1,Rs 280,Rs 280
+KGT-202606-0131,2026-06-03,Daal Chana 1kg,Grocery,Online,6,Rs 350,"Rs 2,100"
+KGT-202606-0110,2026-06-07,Chips Large,Snacks,WhatsApp,3,,Rs 465
+KGT-202606-0186,2026-06-02,Juice 1L,Beverages,WhatsApp,6,Rs 325,"Rs 1,950"
+KGT-202606-0051,2026-06-27,Juice 1L,Beverages,Counter,2,Rs 320,Rs 640
+KGT-202606-0138,2026-06-15,Butter 200g,Dairy,Counter,6,Rs 475,"Rs 2,850"
+KGT-202606-0027,2026-06-16,Butter 200g,Dairy,Counter,1,Rs 465,Rs 465
+KGT-202606-0198,2026-06-03,Dishwash Liquid,Household,Online,3,Rs 245,Rs 735
+KGT-202606-0041,2026-06-26,Butter 200g,Dairy,Counter,2,Rs 470,Rs 940
+KGT-202606-0096,2026-06-20,Cooking Oil 1L,Grocery,Counter,3,Rs 580,"Rs 1,740"
+KGT-202606-0021,2026-06-10,Chips Large,Snacks,Counter,2,Rs 150,Rs 300
+KGT-202606-0047,2026-06-14,Daal Chana 1kg,Grocery,WhatsApp,4,Rs 340,"Rs 1,360"
+KGT-202606-0054,2026-06-10,Biscuits Family Pack,Snacks,Online,2,Rs 220,Rs 440
+KGT-202606-0196,2026-06-08,Butter 200g,Dairy,WhatsApp,-1,Rs 470,-Rs 470
+KGT-202606-0136,2026-06-19,Hand Wash,Personal Care,Counter,5,Rs 325,"Rs 1,625"
+KGT-202606-0068,2026-06-28,Detergent 1kg,Household,WhatsApp,4,Rs 625,"Rs 2,500"
+KGT-202606-0166,2026-06-16,Cooking Oil 1L,Grocery,Counter,5,Rs 555,"Rs 2,775"
+KGT-202606-0086,2026-06-10,Milk 1L,Dairy,Counter,4,Rs 205,Rs 820
+KGT-202606-0171,2026-06-13,Tea 950g,Beverages,Online,4,"Rs 1,165","Rs 4,660"
+KGT-202606-0072,2026-06-07,Dishwash Liquid, household ,Counter,5,Rs 240,"Rs 1,200"
+KGT-202606-0176,2026-06-18,Sugar 1kg,Grocery,Counter,3,Rs 185,Rs 555
+KGT-202606-0084,2026-06-11,Rice 5kg,Grocery,Counter,2,"Rs 1,615","Rs 3,230"
+KGT-202606-0055,2026-06-27,Toothpaste,Personal Care,WhatsApp,2,Rs 265,Rs 530
+KGT-202606-0179,2026-06-22,Sugar 1kg,Grocery,Counter,4,Rs 185,Rs 740
+KGT-202606-0191,2026-06-13,Butter 200g,Dairy,WhatsApp,6,Rs 455,"Rs 2,730"
+KGT-202606-0103,2026-06-05,Chips Large,Snacks,Online,5,Rs 150,Rs 750
+KGT-202606-0120,2026-06-23,Biscuits Family Pack,Snacks,Counter,4,Rs 220,Rs 880
+KGT-202606-0035,2026-06-20,Dishwash Liquid,Household,Counter,-3,Rs 240,-Rs 720
+KGT-202606-0049,2026-06-03,Rice 5kg,Grocery,WhatsApp,6,"Rs 1,720","Rs 10,320"
+KGT-202606-0045,2026-06-25,Namkeen 400g,,Online,2,Rs 380,Rs 760
+KGT-202606-0058,2026-06-22,Namkeen 400g,Snacks,Counter,5,Rs 385,"Rs 1,925"
+KGT-202606-0083,2026-06-27,Atta 10kg,Grocery,WhatsApp,4,"Rs 1,480","Rs 5,920"
+,,,,,,,
+KGT-202606-0094,2026-06-04,Soap 3-pack,Household,Counter,3,Rs 280,Rs 840
+KGT-202606-0161,2026-06-17,Yogurt 500g,Dairy,WhatsApp,4,Rs 185,Rs 740
+KGT-202606-0121,2026-06-08,Dishwash Liquid,Household,Online,5,Rs 240,"Rs 1,200"
+KGT-202606-0014,2026-06-27,Milk 1L,Dairy,Counter,6,Rs 205,"Rs 1,230"
+KGT-202606-0065,2026-06-13,Rice 5kg,Grocery,Counter,6,"Rs 1,715","Rs 10,290"
+KGT-202606-0200,2026-06-02,Soap 3-pack,Household,WhatsApp,5,Rs 270,"Rs 1,350"
+KGT-202606-0008,2026-06-15,Hand Wash, personal care ,Counter,3,Rs 310,Rs 930
+KGT-202606-0182,2026-06-27,Hand Wash,Personal Care,Counter,5,Rs 305,"Rs 1,525"
+KGT-202606-0204,2026-06-27,Milk 1L,Dairy,Online,4,Rs 205,Rs 820
+KGT-202606-0085,2026-06-19,Butter 200g,Dairy,WhatsApp,4,Rs 465,"Rs 1,860"
+KGT-202606-0042,2026-06-28,Juice 1L,Beverages,Counter,5,Rs 330,"Rs 1,650"
+KGT-202606-0030,2026-06-13,Namkeen 400g,Snacks,WhatsApp,-2,Rs 380,-Rs 760
+KGT-202606-0179,2026-06-22,Sugar 1kg,Grocery,Counter,4,Rs 185,Rs 740
+KGT-202606-0082,2026-06-21,Butter 200g,Dairy,WhatsApp,4,Rs 480,"Rs 1,920"
+KGT-202606-0112,2026-06-15,Hand Wash,Personal Care,Online,3,Rs 305,Rs 915
+KGT-202606-0142,2026-06-27,Tea 950g,Beverages,Counter,1,"Rs 1,200","Rs 1,200"
+KGT-202606-0032,2026-06-09,Butter 200g,Dairy,Online,5,Rs 450,"Rs 2,250"
+KGT-202606-0089,2026-06-03,Daal Chana 1kg,Grocery,Counter,-3,Rs 345,"-Rs 1,035"
+KGT-202606-0150,2026-06-17,Sugar 1kg,Grocery,Counter,2,Rs 170,Rs 340
+KGT-202606-0059,2026-06-02,Cooking Oil 1L,Grocery,Counter,1,Rs 560,Rs 560
+KGT-202606-0185,2026-06-11,Dishwash Liquid,Household,Counter,5,Rs 250,"Rs 1,250"
+KGT-202606-0156,2026-06-22,Tea 950g,Beverages,Counter,3,"Rs 1,205","Rs 3,615"
+KGT-202606-0017,2026-06-16,Namkeen 400g,Snacks,Counter,2,Rs 390,Rs 780
+KGT-202606-0151,2026-06-28,Sugar 1kg,Grocery,WhatsApp,3,Rs 170,Rs 510
+KGT-202606-0095,2026-06-02,Daal Chana 1kg,Grocery,WhatsApp,6,Rs 355,"Rs 2,130"
+KGT-202606-0145,2026-06-22,Hand Wash,Personal Care,WhatsApp,5,Rs 325,"Rs 1,625"
+KGT-202606-0081,2026-06-09,Detergent 1kg,Household,WhatsApp,1,Rs 635,Rs 635
+KGT-202606-0057,2026-06-15,Soap 3-pack,Household,WhatsApp,1,Rs 280,Rs 280
+KGT-202606-0003,2026-06-25,Daal Chana 1kg,Grocery,Counter,3,Rs 330,Rs 990
+KGT-202606-0093,2026-06-16,Hand Wash,Personal Care,Online,4,Rs 305,"Rs 1,220"
+KGT-202606-0039,2026-06-14,Chips Large,Snacks,Online,6,Rs 155,Rs 930
+KGT-202606-0048,2026-06-23,Soap 3-pack,Household,WhatsApp,4,Rs 285,"Rs 1,140"
+KGT-202606-0007,2026-06-23,Soap 3-pack,Household,WhatsApp,3,Rs 275,Rs 825
+KGT-202606-0205,2026-06-26,Dishwash Liquid,Household,WhatsApp,4,Rs 240,Rs 960
+KGT-202606-0001,2026-06-25,Sugar 1kg,Grocery,Counter,3,Rs 175,Rs 525
+KGT-202606-0106,2026-06-09,Cooking Oil 1L,Grocery,Counter,6,Rs 545,"Rs 3,270"
+KGT-202606-0034,2026-06-15,Hand Wash,Personal Care,Online,6,Rs 320,"Rs 1,920"
+KGT-202606-0050,2026-06-02,Tea 950g,Beverages,Online,1,"Rs 1,230","Rs 1,230"
+KGT-202606-0036,2026-06-27,Toothpaste,PERSONAL CARE,Counter,1,Rs 260,Rs 260
+KGT-202606-0019,2026-06-08,Cooking Oil 1L,Grocery,Online,6,Rs 570,"Rs 3,420"
+KGT-202606-0194,2026-06-12,Toothpaste,Personal Care,WhatsApp,5,Rs 260,"Rs 1,300"
+KGT-202606-0016,2026-06-04,Soap 3-pack,HOUSEHOLD,Counter,1,Rs 295,Rs 295
+KGT-202606-0125,2026-06-14,Soap 3-pack,Household,WhatsApp,4,Rs 280,"Rs 1,120"
+KGT-202606-0165,2026-06-25,Cooking Oil 1L,Grocery,Counter,5,Rs 550,"Rs 2,750"
+KGT-202606-0177,2026-06-15,Yogurt 500g,Dairy,WhatsApp,1,Rs 185,Rs 185
+KGT-202606-0155,2026-06-21,Sugar 1kg,Grocery,WhatsApp,6,Rs 170,"Rs 1,020"
+KGT-202606-0075,2026-06-11,Daal Chana 1kg,Grocery,Counter,4,Rs 330,"Rs 1,320"
+KGT-202606-0073,2026-06-28,Hand Wash,Personal Care,Online,5,Rs 315,"Rs 1,575"
+KGT-202606-0100,2026-06-22,Soft Drink 1.5L,Beverages,Counter,3,Rs 195,Rs 585
+KGT-202606-0098,2026-06-17,Shampoo 340ml,Personal Care,WhatsApp,1,Rs 540,Rs 540
+KGT-202606-0078,2026-06-09,Namkeen 400g,Snacks,WhatsApp,1,Rs 395,Rs 395
+KGT-202606-0025,2026-06-15,Atta 10kg, grocery ,Counter,4,"Rs 1,465","Rs 5,860"
+KGT-202606-0101,2026-06-04,Shampoo 340ml,Personal Care,Counter,1,Rs 540,Rs 540
+KGT-202606-0097,2026-06-13,Soap 3-pack,Household,Online,3,Rs 285,Rs 855

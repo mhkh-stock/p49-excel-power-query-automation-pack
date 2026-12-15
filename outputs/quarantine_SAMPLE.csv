@@ -1,0 +1,25 @@
+order_id,sale_date,product,category,channel,qty,unit_price,amount,source_file,reason
+KGT-202606-9002,2026-06-08,Biscuits Family Pack,Snacks,Online,0,Rs 225,Rs 0,sales_2026-06_SAMPLE.csv,zero qty
+,2026-06-25,Daal Chana 1kg,Grocery,Counter,3,Rs 330,Rs 990,sales_2026-06_SAMPLE.csv,missing order_id
+KGT-202606-9004,2026-06-21,Mystery Item X,,WhatsApp,2,Rs 320,Rs 640,sales_2026-06_SAMPLE.csv,"unknown product, blank category"
+KGT-202606-9001,32/13/2026,Sugar 1kg,Grocery,Counter,3,Rs 175,Rs 525,sales_2026-06_SAMPLE.csv,unparseable date
+KGT-202607-9001,32/13/2026,Dishwash Liquid,Household,Walk-in,2,240,480,sales_2026-07_SAMPLE.csv,unparseable date
+KGT-202607-9002,27/07/2026,Namkeen 400g,Snacks,WA,0,370,0,sales_2026-07_SAMPLE.csv,zero qty
+,16/07/2026,Atta 10kg,Grocery,Web,4,1475,5900,sales_2026-07_SAMPLE.csv,missing order_id
+KGT-202607-9004,27/07/2026,Mystery Item X,,Walk-in,2,,680,sales_2026-07_SAMPLE.csv,"unknown product, blank category"
+,23-Aug-2026,Shampoo 340ml,Personal Care,WhatsApp Order,2,Rs 530,"Rs 1,060",sales_2026-08_SAMPLE.csv,missing order_id
+KGT-202608-9002,11-Aug-2026,Detergent 1kg,Household,WhatsApp Order,0,Rs 630,Rs 0,sales_2026-08_SAMPLE.csv,zero qty
+KGT-202608-9004,12-Aug-2026,Mystery Item X,,WhatsApp Order,4,"Rs 1,160","Rs 4,640",sales_2026-08_SAMPLE.csv,"unknown product, blank category"
+KGT-202608-9001,32/13/2026,Tea 950g,BEVERAGES,Shop,2,"Rs 1,235","Rs 2,470",sales_2026-08_SAMPLE.csv,unparseable date
+KGT-202609-9002,09/04/2026,Toothpaste,Personal Care,In-store,0,PKR 255.00,PKR 0.00,sales_2026-09_SAMPLE.csv,zero qty
+KGT-202609-9001,32/13/2026,Atta 10kg,grocery,WhatsApp,4,"PKR 1,490.00","PKR 5,960.00",sales_2026-09_SAMPLE.csv,unparseable date
+,09/03/2026,Soap 3-pack,Household,Online,2,PKR 295.00,PKR 590.00,sales_2026-09_SAMPLE.csv,missing order_id
+KGT-202609-9004,09/01/2026,Mystery Item X,,In-store,3,PKR 185.00,PKR 555.00,sales_2026-09_SAMPLE.csv,"unknown product, blank category"
+KGT-202610-9001,32/13/2026,Soft Drink 1.5L,beverages,wa,3 pcs,Rs. 195.00,Rs. 585.00,sales_2026-10_SAMPLE.csv,unparseable date
+,27.10.2026,Toothpaste,Personal Care,ONLINE,1 pcs,Rs. 260.00,Rs. 260.00,sales_2026-10_SAMPLE.csv,missing order_id
+KGT-202610-9004,22.10.2026,Mystery Item X,,wa,4 pcs,Rs. 240.00,Rs. 960.00,sales_2026-10_SAMPLE.csv,"unknown product, blank category"
+KGT-202610-9002,11.10.2026,Tea 950g,Beverages,counter,0 pcs,"Rs. 1,170.00",Rs. 0.00,sales_2026-10_SAMPLE.csv,zero qty
+KGT-202611-9002,24 Nov 2026,Biscuits Family Pack,Snacks,WhatsApp,0,225.00,0.00,sales_2026-11_SAMPLE.csv,zero qty
+KGT-202611-9004,07 Nov 2026,Mystery Item X,,Retail,5,,875.00,sales_2026-11_SAMPLE.csv,"unknown product, blank category"
+,16 Nov 2026,Dishwash Liquid,HOUSEHOLD,Retail,4,250.00,"1,000.00",sales_2026-11_SAMPLE.csv,missing order_id
+KGT-202611-9001,32/13/2026,Soft Drink 1.5L,Beverages,Retail,4,190.00,760.00,sales_2026-11_SAMPLE.csv,unparseable date
