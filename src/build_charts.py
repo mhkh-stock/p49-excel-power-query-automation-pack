@@ -27,6 +27,9 @@ def save(fig, name):
 def main():
     s = json.loads((OUT / "powerquery_summary.json").read_text(encoding="utf-8"))
     monthly = s["monthly"]
+    months = s["months"]
+    period = (f"{months[0]} to {months[-1]}" if len(months) > 1
+              else months[0])
     labels = [m["month"] for m in monthly]
 
     fig, ax = plt.subplots(figsize=(7.2, 3.6))
@@ -38,7 +41,7 @@ def main():
         ax.annotate(f"{m['net_pkr']/1000:,.0f}k", (i, m["net_pkr"] / 1000),
                     ha="center", va="bottom", fontsize=8)
     ax.set_ylabel("PKR thousands")
-    ax.set_title("Monthly revenue, Jun-Nov 2026 (SAMPLE)")
+    ax.set_title(f"Monthly revenue, {period} (SAMPLE)")
     ax.legend(frameon=False)
     save(fig, "monthly_revenue.png")
 

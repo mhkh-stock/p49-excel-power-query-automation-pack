@@ -42,12 +42,22 @@ def agg(rows, key):
 
 
 def main():
-    clean, quarantine, audit = clean_all()
+    try:
+        clean, quarantine, audit = clean_all()
+    except ValueError as e:
+        print(f"FAIL: {e}", file=sys.stderr)
+        raise SystemExit(1)
+    if not clean:
+        print("FAIL: no clean rows -- every row was quarantined or "
+              "dropped; outputs left untouched. Read the quarantine "
+              "reasons and fix the input or the manifest.",
+              file=sys.stderr)
+        raise SystemExit(1)
     OUT.mkdir(parents=True, exist_ok=True)
     monthly = agg(clean, "month")
     prev = None
     for m in monthly:
-        m["net_mom_pct"] = (None if prev is None else
+        m["net_mom_pct"] = (None if prev is None or prev == 0 else
                             round(100.0 * (m["net_pkr"] - prev) / prev, 2))
         prev = m["net_pkr"]
     category = sorted(agg(clean, "category"), key=lambda x: -x["net_pkr"])
@@ -55,7 +65,8 @@ def main():
     net = round(sum(r["amount_pkr"] for r in clean), 2)
     for group in (category, channel):
         for g in group:
-            g["share_pct"] = round(100.0 * g["net_pkr"] / net, 2)
+            g["share_pct"] = (round(100.0 * g["net_pkr"] / net, 2)
+                          if net else None)
     products = sorted(agg(clean, "product"), key=lambda x: -x["net_pkr"])[:10]
     sale_lines = [r for r in clean if r["qty"] > 0]
     summary = {
@@ -66,8 +77,9 @@ def main():
         "gross_revenue_pkr": round(sum(r["amount_pkr"] for r in sale_lines), 2),
         "returns_pkr": round(sum(r["amount_pkr"] for r in clean if r["qty"] < 0), 2),
         "return_lines": sum(r["is_return"] for r in clean),
-        "avg_sale_line_pkr": round(
-            sum(r["amount_pkr"] for r in sale_lines) / len(sale_lines), 2),
+        "avg_sale_line_pkr": (round(
+            sum(r["amount_pkr"] for r in sale_lines) / len(sale_lines), 2)
+            if sale_lines else None),
         "monthly": monthly, "category": category, "channel": channel,
         "top_products": products,
         "quarantine_reasons": sorted(
@@ -78,6 +90,7 @@ def main():
         "defects_fixed_total": int(
             audit["blank_rows_dropped"] + audit["duplicate_rows_dropped"]
             + audit["blank_category_filled"] + audit["unit_price_derived"]
+            + audit["amount_derived"]
             + audit["amount_mismatch_corrected"] + audit["rows_quarantined"]),
     }
     with (OUT / "cleaned_sales_SAMPLE.csv").open("w", newline="", encoding="utf-8") as fh:

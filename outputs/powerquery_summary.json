@@ -18,7 +18,9 @@
     "return_rows": 43,
     "duplicate_rows_dropped": 44,
     "unit_price_derived": 23,
-    "rows_out": 1427
+    "rows_out": 1427,
+    "duplicate_conflicts": 0,
+    "amount_derived": 0
   },
   "net_revenue_pkr": 2197715.0,
   "gross_revenue_pkr": 2241930.0,

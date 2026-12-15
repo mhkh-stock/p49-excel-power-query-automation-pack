@@ -27,7 +27,19 @@ let
         (r) => Text.Lower(r[Extension]) = ".csv"),
     Joined = Table.NestedJoin(CsvOnly, {"Name"}, Manifest, {"file"},
                  "manifest", JoinKind.Inner),
-    Expanded = Table.ExpandTableColumn(Joined, "manifest",
+    // A CSV in the folder with no manifest row (or a manifest row
+    // with no file) must fail loudly: silently skipping it would
+    // drop a month of sales, and guessing its date format is how
+    // day/month swaps happen.
+    Checked = if Table.RowCount(Joined) <> Table.RowCount(Manifest)
+                 or Table.RowCount(Joined) <> Table.RowCount(CsvOnly)
+              then error Error.Record(
+                  "Manifest mismatch",
+                  "Every CSV in the folder needs one manifest row "
+                  & "with its declared date format, and every "
+                  & "manifest row needs its file. Check both.")
+              else Joined,
+    Expanded = Table.ExpandTableColumn(Checked, "manifest",
                    {"date_format"}, {"date_format"}),
 
     // Clean each file with the shared function, keep the source name.

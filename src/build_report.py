@@ -52,16 +52,21 @@ def footer(canvas, doc):
 def main():
     s = json.loads((OUT / "powerquery_summary.json").read_text(encoding="utf-8"))
     a = s["audit"]
+    n_files = a["files_read"]
+    months = s["months"]
+    period = (f"{months[0]} to {months[-1]}" if len(months) > 1
+              else months[0])
     styles = getSampleStyleSheet()
     h1, h2, body = styles["Title"], styles["Heading2"], styles["BodyText"]
     body.fontSize, body.leading = 10.5, 15
     story = [
-        Paragraph("Six messy monthly files, one refresh", h1),
+        Paragraph(f"{n_files} messy monthly files, one refresh", h1),
         Paragraph("Excel Power Query Automation Pack - Kohat General "
-                  "Traders (SAMPLE, fictional), Jun-Nov 2026", h2),
+                  f"Traders (SAMPLE, fictional), {period}", h2),
         Paragraph(
-            f"Six monthly sales exports arrived in six different shapes: "
-            f"different column names and order, six date formats, money "
+            f"{n_files} monthly sales exports arrived in different "
+            f"shapes: different column names and order, a declared "
+            f"date format per file, money "
             f"as text ('Rs 1,200'), duplicate rows, negative returns and "
             f"blank categories. One Power Query refresh now combines, "
             f"cleans and reports them: <b>{a['rows_in']:,} rows in, "
@@ -112,12 +117,12 @@ def main():
         Spacer(1, 3 * mm),
         table([["Defect", "Rows", "Rule"],
                ["Duplicate rows dropped", f"{a['duplicate_rows_dropped']}",
-                "Same order_id twice, incl. Nov re-sending 8 Oct rows"],
+                "Same order_id twice, incl. a later file re-sending earlier rows"],
                ["Blank categories filled", f"{a['blank_category_filled']}",
                 "Product-to-category lookup, never guessed"],
                ["Rows quarantined", f"{a['rows_quarantined']}",
                 "Refused with a reason (bad date, zero qty, missing id, "
-                "unknown product)"],
+                "unknown product/channel, bad price)"],
                ["Blank rows dropped", f"{a['blank_rows_dropped']}",
                 "Fully empty export rows"],
                ["Unit prices derived", f"{a['unit_price_derived']}",

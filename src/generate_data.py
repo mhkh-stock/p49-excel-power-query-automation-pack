@@ -172,10 +172,10 @@ def main():
         if month == "2026-10":
             october_rows = [dict(r) for r in rows[:8]]
         if month == "2026-11" and october_rows:
-            # November file re-sends 8 October rows verbatim, in
-            # November's column layout but with October values/dates
-            # re-expressed in November formats is NOT what happens in
-            # real life -- the rows keep October ids, so dedupe on
+            # November file re-sends 8 October rows in November's
+            # column layout and date format (the October ids and
+            # values are kept; the day is re-drawn, as a re-export
+            # would still carry the same order_id) -- dedupe on
             # order_id must catch them across the append.
             for r in october_rows:
                 rec = dict(r)

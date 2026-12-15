@@ -17,8 +17,12 @@ let
         r[order_id] <> null and r[order_id] <> ""
         and r[sale_date] <> null
         and r[qty] <> null and r[qty] <> 0
-        and r[unit_price] <> null and r[amount] <> null
-        and r[category] <> null and r[channel] <> null),
+        and r[unit_price] <> null and r[unit_price] > 0
+        and r[amount] <> null
+        and not r[price_unparseable] and not r[amount_unparseable]
+        and r[category] <> null and r[channel] <> null
+        and (r[lookup_category] = null
+             or r[lookup_category] = r[category])),
     // Table.Distinct keeps the first row per order_id; the combine
     // step sorted by date, so the original month wins over a
     // re-sent copy.

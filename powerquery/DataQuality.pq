@@ -1,4 +1,8 @@
 // DataQuality -- one-row audit of what the refresh did (P49).
+// Note: rows_combined counts rows AFTER blank rows are dropped
+// inside fnCleanMonth (1,495 in the SAMPLE), while the Python
+// proof's rows_in counts every row including blanks (1,513).
+// Compare like with like: rows_combined + blank rows = rows_in.
 // Paste as a blank query named DataQuality. Compare its numbers
 // with last month's: a sudden jump in duplicates or quarantine
 // means the new export changed shape -- investigate before

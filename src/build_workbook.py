@@ -18,7 +18,6 @@ from pathlib import Path
 
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
-from openpyxl.utils import get_column_letter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from transform import clean_all  # noqa: E402
@@ -58,6 +57,9 @@ def print_ready(ws, landscape=False):
 def main():
     s = json.loads((OUT / "powerquery_summary.json").read_text(encoding="utf-8"))
     clean, quarantine, audit = clean_all()
+    months = s["months"]
+    period = (f"{months[0]} to {months[-1]}" if len(months) > 1
+              else months[0])
     wb = Workbook()
 
     # ---------- Clean_Data first (formulas point at it) ----------
@@ -81,10 +83,13 @@ def main():
             cell.number_format = PKR2
     print_ready(ws, landscape=True)
     # column letters: C month, E category, F channel, G qty, I amount, J is_return
-    AMT, QTY, MON, CAT, CHAN, RET = (f"Clean_Data!$I$2:$I${last}",
-        f"Clean_Data!$G$2:$G${last}", f"Clean_Data!$C$2:$C${last}",
-        f"Clean_Data!$E$2:$E${last}", f"Clean_Data!$F$2:$F${last}",
-        f"Clean_Data!$J$2:$J${last}")
+    # Whole-column ranges (header text is ignored by SUM/SUMIFS) so
+    # rows a later Power Query refresh loads below the current data
+    # are counted without editing formulas.
+    AMT, QTY, MON, CAT, CHAN, RET = ("Clean_Data!$I:$I",
+        "Clean_Data!$G:$G", "Clean_Data!$C:$C",
+        "Clean_Data!$E:$E", "Clean_Data!$F:$F",
+        "Clean_Data!$J:$J")
 
     # ---------- ReadMe ----------
     rm = wb.create_sheet("ReadMe", 0)
@@ -92,8 +97,9 @@ def main():
     rm["A1"].font = TITLE
     lines = [
         "Client (SAMPLE): Kohat General Traders - fictional store.",
-        "Six messy monthly sales files (Jun-Nov 2026) combined, cleaned",
-        "and reported by one refresh: no manual copy-paste, no retyping.",
+        f"{audit['files_read']} messy monthly sales files ({period})",
+        "combined, cleaned and reported by one refresh: no manual",
+        "copy-paste, no retyping.",
         "",
         "HONEST NOTE: the Power Query M code in powerquery/ was written",
         "to spec but NOT executed in Excel on the build machine (no",
@@ -104,8 +110,8 @@ def main():
         "",
         "Sheets: Dashboard (live KPIs) | Monthly_Trend | Category_Pivot",
         "| Channel_Pivot | Clean_Data | Data_Quality | Refresh_Guide |",
-        "Method. Every KPI is a live formula over Clean_Data - change a",
-        "row there and the dashboard moves.",
+        "Method. Revenue/line KPIs are live formulas over Clean_Data -",
+        "change a row there and the dashboard moves.",
     ]
     for i, line in enumerate(lines, start=3):
         rm.cell(row=i, column=1, value=line)
@@ -114,13 +120,13 @@ def main():
 
     # ---------- Dashboard ----------
     db = wb.create_sheet("Dashboard", 1)
-    db["A1"] = "Dashboard - Kohat General Traders (SAMPLE), Jun-Nov 2026"
+    db["A1"] = f"Dashboard - Kohat General Traders (SAMPLE), {period}"
     db["A1"].font = TITLE
     kpis = [
         ("Net revenue (PKR)", f"=SUM({AMT})", PKR),
         ("Gross revenue (PKR)", f'=SUMIFS({AMT},{QTY},">0")', PKR),
         ("Returns value (PKR)", f'=SUMIFS({AMT},{QTY},"<0")', PKR),
-        ("Clean order lines", f"=COUNTA(Clean_Data!$A$2:$A${last})", '#,##0'),
+        ("Clean order lines", "=COUNTA(Clean_Data!$A:$A)-1", '#,##0'),
         ("Return lines", f"=SUM({RET})", '#,##0'),
         ("Return line %", f"=IF(B7=0,0,B8/B7)", PCT),
         ("Average sale line (PKR)", f'=AVERAGEIFS({AMT},{QTY},">0")', PKR),
@@ -135,8 +141,8 @@ def main():
         db.cell(row=i, column=1, value=label)
         cell = db.cell(row=i, column=2, value=value)
         cell.number_format, cell.font = fmt, BOLD
-    db["A16"] = ("All values are live formulas over Clean_Data "
-                 "(rows-in and defects are refresh-audit counts). "
+    db["A16"] = ("Revenue/line KPIs are live formulas over Clean_Data; "
+                 "months, rows-in and defects are refresh-audit counts. "
                  "Returns are negative lines, so net = gross + returns.")
     db["A16"].alignment = Alignment(wrap_text=True)
     db.merge_cells("A16:B17")
@@ -175,9 +181,17 @@ def main():
                     PCT if c == 8 else PKR if c >= 5 else '#,##0')
             r += 1
         sh.cell(row=r, column=1, value="TOTAL").font = BOLD
+        # TOTAL reads Clean_Data directly, not the group rows above:
+        # if a refresh brings a new month/category/channel that is
+        # not listed yet, TOTAL still ties to the Dashboard and the
+        # gap against the group rows is visible instead of hidden.
+        totals = {2: "=COUNTA(Clean_Data!$A:$A)-1",
+                  3: f"=SUM({RET})", 4: f"=SUM({QTY})",
+                  5: f'=SUMIFS({AMT},{QTY},">0")',
+                  6: f'=SUMIFS({AMT},{QTY},"<0")',
+                  7: f"=SUM({AMT})"}
         for c in range(2, 8):
-            col = get_column_letter(c)
-            cell = sh.cell(row=r, column=c, value=f"=SUM({col}4:{col}{r-1})")
+            cell = sh.cell(row=r, column=c, value=totals[c])
             cell.font = BOLD
             cell.number_format = PKR if c >= 5 else '#,##0'
         sh.freeze_panes = "A4"
@@ -203,11 +217,15 @@ def main():
         ("Rows in (incl. blank rows)", audit["rows_in"], "Counted before any cleaning"),
         ("Blank rows dropped", audit["blank_rows_dropped"], "Fully empty export rows"),
         ("Duplicate rows dropped", audit["duplicate_rows_dropped"],
-         "Same order_id twice (incl. Nov re-sending 8 Oct rows)"),
+         "Same order_id twice (incl. a later file re-sending earlier rows)"),
         ("Blank categories filled", audit["blank_category_filled"],
          "Product -> category lookup, never guessed"),
         ("Unit prices derived", audit["unit_price_derived"],
          "amount / qty when price cell was blank"),
+        ("Amounts derived", audit["amount_derived"],
+         "qty x unit_price when the amount cell was blank"),
+        ("Duplicate conflicts", audit["duplicate_conflicts"],
+         "Dropped duplicates whose values disagreed with the kept row"),
         ("Amounts corrected", audit["amount_mismatch_corrected"],
          "amount recomputed as qty x unit_price"),
         ("Rows quarantined", audit["rows_quarantined"],

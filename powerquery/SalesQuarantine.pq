@@ -12,8 +12,15 @@ let
         else if r[sale_date] = null then "unparseable date"
         else if r[qty] = null then "unparseable qty"
         else if r[qty] = 0 then "zero qty"
-        else if r[amount] = null then "unparseable amount"
+        else if r[price_unparseable] then "unparseable unit price"
+        else if r[unit_price] <> null and r[unit_price] <= 0
+            then "non-positive unit price"
+        else if r[amount_unparseable] or r[amount] = null
+            then "unparseable amount"
         else if r[category] = null then "unknown product, blank category"
+        else if r[lookup_category] <> null
+                and r[lookup_category] <> r[category]
+            then "category contradicts product lookup"
         else if r[channel] = null then "unknown channel"
         else null, type nullable text),
     Rejected = Table.SelectRows(WithReason, (r) => r[reason] <> null)

@@ -62,32 +62,58 @@ let
                            and Record.Field(r, c) <> ""))),
 
     // Money text -> number: "(Rs 450)" is a negative (return),
-    // "Rs 1,200" / "PKR 1,200.00" / "Rs. 1,200.00" all parse.
+    // "Rs 1,200" / "PKR 1,200.00" / "Rs. 1,200.00" / "rs 1,200" /
+    // "Rs -450" all parse. Currency words are stripped
+    // case-insensitively (work on the lowered text; digits and the
+    // decimal point are unaffected). Garbage returns null.
     ParseMoney = (t as nullable text) as nullable number =>
         if t = null or t = "" then null else
         let
             paren = Text.StartsWith(t, "(") and Text.EndsWith(t, ")"),
-            inner = if paren then Text.Trim(Text.BetweenDelimiters(t, "(", ")"))
-                    else t,
-            neg   = paren or Text.StartsWith(inner, "-"),
+            inner = Text.Lower(if paren
+                        then Text.Trim(Text.BetweenDelimiters(t, "(", ")"))
+                        else t),
             bare  = Text.Trim(Text.Replace(
                         Text.Replace(
                             Text.Replace(
-                                Text.Replace(inner, "PKR", ""),
-                            "Rs.", ""), "Rs", ""), ",", "")),
-            value = try Number.FromText(Text.Trim(
-                        if Text.StartsWith(bare, "-")
-                        then Text.AfterDelimiter(bare, "-") else bare))
-                    otherwise null
+                                Text.Replace(inner, "pkr", ""),
+                            "rs.", ""), "rs", ""), ",", "")),
+            neg   = paren or Text.StartsWith(bare, "-"),
+            digits = Text.Trim(if Text.StartsWith(bare, "-")
+                        then Text.AfterDelimiter(bare, "-") else bare),
+            // strict: digits with one optional decimal point only,
+            // so "1e5" / "inf" style text can never become a number
+            value = if Text.StartsWith(digits, "-")
+                       or Text.Contains(digits, "e")
+                       or List.Count(Text.Split(digits, ".")) > 2
+                    then null
+                    else try Number.FromText(digits) otherwise null
         in if value = null then null else if neg then -value else value,
 
-    // Qty text -> integer: "2 pcs" and "-1" both parse.
+    // Qty text -> integer: "2 pcs", "-1" and "+2" parse; "2.5"
+    // does not (a fractional qty is refused, never rounded).
     ParseQty = (t as nullable text) as nullable number =>
-        if t = null or t = "" then null
-        else try Number.FromText(Text.Trim(Text.Replace(
-                 Text.Lower(t), "pcs", ""))) otherwise null,
+        if t = null or t = "" then null else
+        let
+            lowered = Text.Lower(Text.Trim(t)),
+            bare = Text.Trim(if Text.EndsWith(lowered, "pcs")
+                        then Text.BeforeDelimiter(lowered, "pcs")
+                        else lowered),
+            value = try Number.FromText(bare) otherwise null
+        in if value = null or Number.Mod(value, 1) <> 0
+           then null else value,
 
-    Typed = Table.TransformColumns(NoBlankRows, {
+    // Blank price/amount cells may be derived below; garbage text
+    // in those cells may not. ParseMoney returns null for both, so
+    // flag the garbage case before typing erases the difference.
+    Flagged = Table.AddColumn(
+        Table.AddColumn(NoBlankRows, "price_unparseable",
+            (r) => r[unit_price] <> null and r[unit_price] <> ""
+                   and ParseMoney(r[unit_price]) = null, type logical),
+        "amount_unparseable",
+            (r) => r[amount] <> null and r[amount] <> ""
+                   and ParseMoney(r[amount]) = null, type logical),
+    Typed = Table.TransformColumns(Flagged, {
         {"sale_date",  (t) => try Date.FromText(t,
                             [Format = dateFormat, Culture = "en-GB"])
                           otherwise null, type nullable date},
@@ -135,19 +161,28 @@ let
         [product = "Yogurt 500g", category_fill = "Dairy"],
         [product = "Butter 200g", category_fill = "Dairy"]
     }),
-    Merged = Table.NestedJoin(WithChannel, {"product"},
-                 ProductCategory, {"product"}, "lookup", JoinKind.LeftOuter),
+    // Product match is case-insensitive ("rice 5kg" still fills),
+    // via a lowered key on both sides.
+    WithKey = Table.AddColumn(WithChannel, "product_key",
+        (r) => if r[product] = null then null
+               else Text.Lower(r[product]), type nullable text),
+    LookupKeyed = Table.AddColumn(ProductCategory, "product_key",
+        (r) => Text.Lower(r[product]), type text),
+    Merged = Table.NestedJoin(WithKey, {"product_key"},
+                 LookupKeyed, {"product_key"}, "lookup", JoinKind.LeftOuter),
     Expanded = Table.ExpandTableColumn(Merged, "lookup",
                    {"category_fill"}, {"category_fill"}),
-    Filled = Table.TransformColumns(Expanded, {
-        {"category", (t) => t, type nullable text}}),
-    WithCategory = Table.AddColumn(Filled, "category_final",
+    WithCategory = Table.AddColumn(Expanded, "category_final",
         (r) => if r[category] <> null then r[category]
                else r[category_fill], type nullable text),
+    // lookup_category is kept so SalesQuarantine can refuse a
+    // stated category that contradicts the lookup for a known
+    // product, instead of silently reporting it under both.
     Dropped = Table.RemoveColumns(WithCategory,
-                  {"category", "category_fill"}),
+                  {"category", "product_key"}),
     RenamedBack = Table.RenameColumns(Dropped,
-                      {{"category_final", "category"}}),
+                      {{"category_final", "category"},
+                       {"category_fill", "lookup_category"}}),
 
     // Missing unit price derived from amount/qty; amount then
     // recomputed as qty * unit_price so stated totals that

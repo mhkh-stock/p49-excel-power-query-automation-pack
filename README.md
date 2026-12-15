@@ -96,10 +96,24 @@ across the whole append, so re-attaching last month's file cannot
 double-count it. **Audit** (`DataQuality.pq`): files/rows in,
 quarantined, duplicates dropped, rows out, net revenue — compare
 every refresh; a sudden jump means the export changed shape.
+(Note: the Excel audit's `rows_combined` counts rows after blank
+rows are dropped — 1,495 in this SAMPLE — while the Python
+proof's `rows_in` counts every row including blanks, 1,513.
+Compare like with like.)
 **Proof:** `src/transform.py` runs the identical steps;
 `src/checks.py` recomputes everything from the raw files with its
 own parser and cross-checks the CSVs, SQLite views, the
 LibreOffice-recalculated workbook, the PDF and this README.
+
+**Refusal rules (never silent):** garbage money/qty text, a zero
+or negative unit price, an unknown channel, and a stated category
+that contradicts the product lookup all quarantine the row with a
+named reason — only *blank* price/amount cells are derived, never
+garbage ones. A CSV dropped in the folder without a manifest row
+(or a renamed column) fails the refresh loudly instead of
+silently dropping a month or quarantining every row. A duplicate
+whose values conflict with the kept row is counted separately in
+the audit (`duplicate_conflicts`; 0 in this SAMPLE).
 
 **Limits, stated upfront:** the M code was NOT executed in Excel
 here (see honesty note above); SAMPLE data, one fictional store;

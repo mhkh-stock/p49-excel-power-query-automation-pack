@@ -21,7 +21,18 @@ DB = ROOT / "data" / "processed" / "sales.db"
 
 
 def main():
-    clean, quarantine, audit = clean_all()
+    try:
+        clean, quarantine, audit = clean_all()
+    except ValueError as e:
+        print(f"FAIL: {e}", file=sys.stderr)
+        raise SystemExit(1)
+    if not clean:
+        # Never replace a good database with an empty one because
+        # the new input was broken: fail loudly, keep the old DB.
+        print("FAIL: no clean rows -- every row was quarantined or "
+              "dropped; existing database left untouched.",
+              file=sys.stderr)
+        raise SystemExit(1)
     DB.parent.mkdir(parents=True, exist_ok=True)
     tmp = DB.with_suffix(".tmp.db")
     if tmp.exists():
@@ -45,8 +56,13 @@ def main():
         n_quar = con.execute("SELECT COUNT(*) FROM quarantine").fetchone()[0]
         assert n_clean == len(clean), (n_clean, len(clean))
         assert n_quar == len(quarantine), (n_quar, len(quarantine))
-    finally:
+    except Exception as e:
         con.close()
+        tmp.unlink(missing_ok=True)
+        print(f"FAIL: database build failed, existing database "
+              f"left untouched: {e}", file=sys.stderr)
+        raise SystemExit(1)
+    con.close()
     tmp.replace(DB)
     print(f"built {DB.relative_to(ROOT)}: {n_clean} clean rows, "
           f"{n_quar} quarantined, audit={dict(audit)}")
